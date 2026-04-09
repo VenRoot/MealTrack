@@ -1,0 +1,8 @@
+schema_version,record_type,plan_name,week,day,day_type,time,title,meal_code,meal_name,item_code,item_name,item_category,quantity,unit,kcal,protein_g,carbs_g,fat_g,fiber_g,shopping_group,step_no,is_optional,training_type,duration_min,target_steps,notes,instruction
+mealtrack.v2,plan,Mein Plan,,,,,,,,,,,,,,,,,,,,,,,Kurze Planbeschreibung,
+mealtrack.v2,target,Mein Plan,,,,Trainingstag,,,,,,,1900,,190,140,55,28,,,,,,,
+mealtrack.v2,schedule,Mein Plan,1,Montag,training,18:30,Training,,,,,,,,,,,,,,,false,Oberkörper,60,9000,,
+mealtrack.v2,meal,Mein Plan,1,Montag,training,12:30,,LUNCH1,Meine Bowl,chicken,Hähnchen,protein,200,g,220,46,0,2,0,,,false,,,
+mealtrack.v2,meal_step,Mein Plan,1,Montag,training,12:30,,LUNCH1,Meine Bowl,,,,,,,,,,,,,1,false,,,,Hähnchen braten und mit Beilage abfüllen.
+mealtrack.v2,prep,Mein Plan,1,Sonntag,,,Batch 1,,,,,,,,,,,,,,1,false,,,,Grundlagen für 2-3 Tage vorbereiten.
+mealtrack.v2,shopping,Mein Plan,1,,,,,,,,rice,Reis,carb,1000,g,,,,,,Kohlenhydrate,,,,Wochenmenge,

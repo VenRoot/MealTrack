@@ -1,0 +1,33 @@
+{
+  "expo": {
+    "name": "MealTrack",
+    "slug": "mealtrack",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSCameraUsageDescription": "Die Kamera wird genutzt, um QR-Codes mit CSV-Importen zu scannen."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#f4efe5"
+      },
+      "edgeToEdgeEnabled": true,
+      "permissions": [
+        "CAMERA"
+      ]
+    },
+    "plugins": [
+      "expo-document-picker",
+      "expo-camera",
+      "expo-asset"
+    ]
+  }
+}

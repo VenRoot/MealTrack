@@ -1,0 +1,29 @@
+column_name,description
+record_type,"Typ des Datensatzes, z.B. recipe_ingredient, day_meal_total, weekly_shopping"
+plan_name,Name des Plans oder Dataset-Identifier
+week,Woche 1-4
+day,Wochentag
+day_type,"training, rest, rest_or_optional"
+time,Uhrzeit oder Zeitfenster
+meal_code,Kurzer Schlüssel der Mahlzeit
+meal_name,Anzeigename der Mahlzeit
+recipe_code,Kurzer Schlüssel des Rezepts
+recipe_name,Anzeigename des Rezepts
+item_code,Kurzer Schlüssel der Zutat
+item_name,Name der Zutat oder Übung
+item_category,"protein, carb, vegetable, fat, fruit"
+quantity,Menge pro Datensatz
+unit,"Einheit, z.B. g oder pcs"
+kcal,Kalorien
+protein_g,Protein in Gramm
+carbs_g,Kohlenhydrate in Gramm
+fat_g,Fett in Gramm
+fiber_g,Ballaststoffe in Gramm
+prep_step_no,Schrittnummer für Zubereitung oder Trainingsreihenfolge
+prep_instruction,Koch- oder Prep-Anweisung
+shopping_group,Gruppe für Einkaufslisten in der App
+is_optional,true/false
+training_type,Art des Trainings
+duration_min,geplante Dauer in Minuten
+target_steps,Schrittziel
+notes,Freitext für Hinweise

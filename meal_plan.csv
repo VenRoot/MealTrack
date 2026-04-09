@@ -1,0 +1,812 @@
+record_type,plan_name,week,day,day_type,time,meal_code,meal_name,recipe_code,recipe_name,item_code,item_name,item_category,quantity,unit,kcal,protein_g,carbs_g,fat_g,fiber_g,prep_step_no,prep_instruction,shopping_group,is_optional,training_type,duration_min,target_steps,notes
+plan_meta,1800_kcal_cut_plan_v1,,,,,,,,,,,,,,,,,,,,,,,,,,"4-week cut plan for 9-17 work schedule, evening training, 2 meals + optional snack"
+macro_target,1800_kcal_cut_plan_v1,,,,,,,,,,daily_target,,,,1800,170,95,70,25,,,,,,,,
+macro_target,1800_kcal_cut_plan_v1,,,,,,,,,,training_day_target,,,,1800,170,105,65,25,,,,,,,,
+macro_target,1800_kcal_cut_plan_v1,,,,,,,,,,rest_day_target,,,,1800,170,80,78,25,,,,,,,,
+recipe_header,1800_kcal_cut_plan_v1,,,,16:30,,,M1A,Pre-Workout Chicken Rice Bowl,,,,,,,,,,,,,,,,,,
+recipe_ingredient,1800_kcal_cut_plan_v1,,,,,,,M1A,Pre-Workout Chicken Rice Bowl,chicken_breast_raw,Hähnchenbrust,protein,220,g,242,50.6,0,2.6,0,,,,,,,,
+recipe_ingredient,1800_kcal_cut_plan_v1,,,,,,,M1A,Pre-Workout Chicken Rice Bowl,rice_cooked,Reis gekocht,carb,180,g,234,4.3,50.4,0.5,0.7,,,,,,,,
+recipe_ingredient,1800_kcal_cut_plan_v1,,,,,,,M1A,Pre-Workout Chicken Rice Bowl,broccoli,Brokkoli,vegetable,200,g,68,5.6,13.2,0.8,6.0,,,,,,,,
+recipe_ingredient,1800_kcal_cut_plan_v1,,,,,,,M1A,Pre-Workout Chicken Rice Bowl,olive_oil,Olivenöl,fat,8,g,72,0,0,8,0,,,,,,,,
+recipe_total,1800_kcal_cut_plan_v1,,,,,,,M1A,Pre-Workout Chicken Rice Bowl,,,,,,616,60.5,63.6,11.9,6.7,,,,,,,,
+recipe_step,1800_kcal_cut_plan_v1,,,,,,,M1A,Pre-Workout Chicken Rice Bowl,,,,,,,,,,,1,Reis vorkochen oder aus der Meal-Prep-Box nehmen.,,,,,,
+recipe_step,1800_kcal_cut_plan_v1,,,,,,,M1A,Pre-Workout Chicken Rice Bowl,,,,,,,,,,,2,"Hähnchen in mundgerechte Stücke schneiden, salzen, pfeffern und mit Paprika würzen.",,,,,,
+recipe_step,1800_kcal_cut_plan_v1,,,,,,,M1A,Pre-Workout Chicken Rice Bowl,,,,,,,,,,,3,Hähnchen in einer Pfanne bei mittlerer bis hoher Hitze garen.,,,,,,
+recipe_step,1800_kcal_cut_plan_v1,,,,,,,M1A,Pre-Workout Chicken Rice Bowl,,,,,,,,,,,4,Brokkoli dämpfen oder mit wenig Wasser in der Pfanne garen.,,,,,,
+recipe_step,1800_kcal_cut_plan_v1,,,,,,,M1A,Pre-Workout Chicken Rice Bowl,,,,,,,,,,,5,"Alles in einer Box oder Schüssel zusammengeben, Olivenöl am Ende darübergeben.",,,,,,
+recipe_header,1800_kcal_cut_plan_v1,,,,16:30,,,M1B,Pre-Workout Turkey Potato Bowl,,,,,,,,,,,,,,,,,,
+recipe_ingredient,1800_kcal_cut_plan_v1,,,,,,,M1B,Pre-Workout Turkey Potato Bowl,turkey_breast_raw,Putenbrust,protein,220,g,237,50.6,0,2.2,0,,,,,,,,
+recipe_ingredient,1800_kcal_cut_plan_v1,,,,,,,M1B,Pre-Workout Turkey Potato Bowl,potato_boiled,Kartoffeln gekocht,carb,300,g,231,5.7,50.1,0.3,5.4,,,,,,,,
+recipe_ingredient,1800_kcal_cut_plan_v1,,,,,,,M1B,Pre-Workout Turkey Potato Bowl,zucchini,Zucchini,vegetable,250,g,42,3.0,7.8,0.8,2.5,,,,,,,,
+recipe_ingredient,1800_kcal_cut_plan_v1,,,,,,,M1B,Pre-Workout Turkey Potato Bowl,olive_oil,Olivenöl,fat,6,g,54,0,0,6,0,,,,,,,,
+recipe_total,1800_kcal_cut_plan_v1,,,,,,,M1B,Pre-Workout Turkey Potato Bowl,,,,,,564,59.3,57.9,9.3,7.9,,,,,,,,
+recipe_step,1800_kcal_cut_plan_v1,,,,,,,M1B,Pre-Workout Turkey Potato Bowl,,,,,,,,,,,1,Kartoffeln am Prep-Tag vorkochen und im Kühlschrank lagern.,,,,,,
+recipe_step,1800_kcal_cut_plan_v1,,,,,,,M1B,Pre-Workout Turkey Potato Bowl,,,,,,,,,,,2,Putenbrust würzen und in der Pfanne goldbraun anbraten.,,,,,,
+recipe_step,1800_kcal_cut_plan_v1,,,,,,,M1B,Pre-Workout Turkey Potato Bowl,,,,,,,,,,,3,Zucchini in Halbringe schneiden und kurz mitbraten.,,,,,,
+recipe_step,1800_kcal_cut_plan_v1,,,,,,,M1B,Pre-Workout Turkey Potato Bowl,,,,,,,,,,,4,Kartoffeln in der Mikrowelle oder Pfanne aufwärmen.,,,,,,
+recipe_step,1800_kcal_cut_plan_v1,,,,,,,M1B,Pre-Workout Turkey Potato Bowl,,,,,,,,,,,5,Alles zusammen portionieren und direkt vor dem Essen salzen.,,,,,,
+recipe_header,1800_kcal_cut_plan_v1,,,,20:45,,,M2A,Post-Workout Beef Eggs Skyr Bowl,,,,,,,,,,,,,,,,,,
+recipe_ingredient,1800_kcal_cut_plan_v1,,,,,,,M2A,Post-Workout Beef Eggs Skyr Bowl,lean_ground_beef_raw,Mageres Hackfleisch,protein,250,g,338,52.5,0,12.5,0,,,,,,,,
+recipe_ingredient,1800_kcal_cut_plan_v1,,,,,,,M2A,Post-Workout Beef Eggs Skyr Bowl,eggs,Eier,protein,2,pcs,156,13.0,1.2,11.0,0,,,,,,,,
+recipe_ingredient,1800_kcal_cut_plan_v1,,,,,,,M2A,Post-Workout Beef Eggs Skyr Bowl,bell_pepper,Paprika,vegetable,200,g,62,2.0,12.0,0.6,4.2,,,,,,,,
+recipe_ingredient,1800_kcal_cut_plan_v1,,,,,,,M2A,Post-Workout Beef Eggs Skyr Bowl,skyr,Skyr,protein,300,g,189,33.0,12.0,0.6,0,,,,,,,,
+recipe_ingredient,1800_kcal_cut_plan_v1,,,,,,,M2A,Post-Workout Beef Eggs Skyr Bowl,berries_frozen,Beeren TK,fruit,100,g,43,1.0,8.0,0.5,4.0,,,,,,,,
+recipe_ingredient,1800_kcal_cut_plan_v1,,,,,,,M2A,Post-Workout Beef Eggs Skyr Bowl,olive_oil,Olivenöl,fat,10,g,90,0,0,10,0,,,,,,,,
+recipe_total,1800_kcal_cut_plan_v1,,,,,,,M2A,Post-Workout Beef Eggs Skyr Bowl,,,,,,878,101.5,33.2,35.2,8.2,,,,,,,,
+recipe_step,1800_kcal_cut_plan_v1,,,,,,,M2A,Post-Workout Beef Eggs Skyr Bowl,,,,,,,,,,,1,"Hackfleisch mit Salz, Pfeffer, Knoblauchpulver und Paprika krümelig anbraten.",,,,,,
+recipe_step,1800_kcal_cut_plan_v1,,,,,,,M2A,Post-Workout Beef Eggs Skyr Bowl,,,,,,,,,,,2,Paprika würfeln und die letzten Minuten mitgaren.,,,,,,
+recipe_step,1800_kcal_cut_plan_v1,,,,,,,M2A,Post-Workout Beef Eggs Skyr Bowl,,,,,,,,,,,3,Eier separat als Spiegelei oder Rührei zubereiten.,,,,,,
+recipe_step,1800_kcal_cut_plan_v1,,,,,,,M2A,Post-Workout Beef Eggs Skyr Bowl,,,,,,,,,,,4,Skyr mit aufgetauten Beeren verrühren oder getrennt essen.,,,,,,
+recipe_step,1800_kcal_cut_plan_v1,,,,,,,M2A,Post-Workout Beef Eggs Skyr Bowl,,,,,,,,,,,5,"Hack, Gemüse und Eier auf einen Teller geben, Olivenöl erst am Ende verwenden.",,,,,,
+recipe_header,1800_kcal_cut_plan_v1,,,,20:45,,,M2B,Post-Workout Salmon Eggs Quark Plate,,,,,,,,,,,,,,,,,,
+recipe_ingredient,1800_kcal_cut_plan_v1,,,,,,,M2B,Post-Workout Salmon Eggs Quark Plate,salmon_raw,Lachs,protein,220,g,458,44.0,0,30.8,0,,,,,,,,
+recipe_ingredient,1800_kcal_cut_plan_v1,,,,,,,M2B,Post-Workout Salmon Eggs Quark Plate,eggs,Eier,protein,2,pcs,156,13.0,1.2,11.0,0,,,,,,,,
+recipe_ingredient,1800_kcal_cut_plan_v1,,,,,,,M2B,Post-Workout Salmon Eggs Quark Plate,spinach,Spinat,vegetable,250,g,58,7.3,3.8,1.0,5.5,,,,,,,,
+recipe_ingredient,1800_kcal_cut_plan_v1,,,,,,,M2B,Post-Workout Salmon Eggs Quark Plate,quark_lowfat,Magerquark,protein,250,g,168,30.0,10.0,0.5,0,,,,,,,,
+recipe_ingredient,1800_kcal_cut_plan_v1,,,,,,,M2B,Post-Workout Salmon Eggs Quark Plate,berries_frozen,Beeren TK,fruit,100,g,43,1.0,8.0,0.5,4.0,,,,,,,,
+recipe_total,1800_kcal_cut_plan_v1,,,,,,,M2B,Post-Workout Salmon Eggs Quark Plate,,,,,,883,95.3,23.0,43.8,9.5,,,,,,,,
+recipe_step,1800_kcal_cut_plan_v1,,,,,,,M2B,Post-Workout Salmon Eggs Quark Plate,,,,,,,,,,,1,Lachs im Ofen bei 180 Grad circa 15 bis 18 Minuten garen oder in der Pfanne braten.,,,,,,
+recipe_step,1800_kcal_cut_plan_v1,,,,,,,M2B,Post-Workout Salmon Eggs Quark Plate,,,,,,,,,,,2,Spinat kurz in der Pfanne zusammenfallen lassen und würzen.,,,,,,
+recipe_step,1800_kcal_cut_plan_v1,,,,,,,M2B,Post-Workout Salmon Eggs Quark Plate,,,,,,,,,,,3,Eier kochen oder als Rührei zubereiten.,,,,,,
+recipe_step,1800_kcal_cut_plan_v1,,,,,,,M2B,Post-Workout Salmon Eggs Quark Plate,,,,,,,,,,,4,Magerquark mit Beeren mischen.,,,,,,
+recipe_step,1800_kcal_cut_plan_v1,,,,,,,M2B,Post-Workout Salmon Eggs Quark Plate,,,,,,,,,,,5,Alles frisch servieren; Lachs möglichst nicht zu trocken garen.,,,,,,
+recipe_header,1800_kcal_cut_plan_v1,,,,22:15,,,SN1,Optional Protein Snack,,,,,,,,,,,,,,,,,,
+recipe_ingredient,1800_kcal_cut_plan_v1,,,,,,,SN1,Optional Protein Snack,whey,Proteinshake,protein,30,g,120,24.0,3.0,2.0,0,,,,,,,,
+recipe_ingredient,1800_kcal_cut_plan_v1,,,,,,,SN1,Optional Protein Snack,almonds,Mandeln,fat,15,g,87,3.2,1.5,7.7,1.8,,,,,,,,
+recipe_total,1800_kcal_cut_plan_v1,,,,,,,SN1,Optional Protein Snack,,,,,,207,27.2,4.5,9.7,1.8,,,,,,,,
+recipe_step,1800_kcal_cut_plan_v1,,,,,,,SN1,Optional Protein Snack,,,,,,,,,,,1,Proteinpulver mit Wasser shaken.,,,,,,
+recipe_step,1800_kcal_cut_plan_v1,,,,,,,SN1,Optional Protein Snack,,,,,,,,,,,2,"Mandeln dazu essen, wenn noch Hunger besteht oder Fette fehlen.",,,,,,
+daily_schedule,1800_kcal_cut_plan_v1,1,Montag,training,09:00-17:00,,,,,,,,,,,,,,,,,,,,,,Arbeit
+daily_schedule,1800_kcal_cut_plan_v1,1,Montag,training,16:30,M1A,Pre-Workout Chicken Rice Bowl,,,,,,,,,,,,,,,,,,,,Meal 1 / Pre-Workout oder erste Hauptmahlzeit
+daily_schedule,1800_kcal_cut_plan_v1,1,Montag,training,18:30,,,,,,,,,,,,,,,,,,,Glutes & Beine,70,9000,Training oder Aktivität
+daily_schedule,1800_kcal_cut_plan_v1,1,Montag,training,20:45,M2A,Post-Workout Beef Eggs Skyr Bowl,,,,,,,,,,,,,,,,,,,,Meal 2 / Post-Workout oder Abendessen
+daily_schedule,1800_kcal_cut_plan_v1,1,Montag,training,22:15,SN1,Optional Protein Snack,,,,,,,,,,,,,,,,true,,,,"Nur wenn Hunger, Protein fehlt oder Kalorien noch offen sind"
+day_meal_ingredient,1800_kcal_cut_plan_v1,1,Montag,training,16:30,M1A,Pre-Workout Chicken Rice Bowl,M1A,Pre-Workout Chicken Rice Bowl,chicken_breast_raw,Hähnchenbrust,protein,220,g,242,50.6,0,2.6,0,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,1,Montag,training,16:30,M1A,Pre-Workout Chicken Rice Bowl,M1A,Pre-Workout Chicken Rice Bowl,rice_cooked,Reis gekocht,carb,180,g,234,4.3,50.4,0.5,0.7,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,1,Montag,training,16:30,M1A,Pre-Workout Chicken Rice Bowl,M1A,Pre-Workout Chicken Rice Bowl,broccoli,Brokkoli,vegetable,200,g,68,5.6,13.2,0.8,6.0,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,1,Montag,training,16:30,M1A,Pre-Workout Chicken Rice Bowl,M1A,Pre-Workout Chicken Rice Bowl,olive_oil,Olivenöl,fat,8,g,72,0,0,8,0,,,,false,,,,
+day_meal_total,1800_kcal_cut_plan_v1,1,Montag,training,16:30,M1A,Pre-Workout Chicken Rice Bowl,M1A,Pre-Workout Chicken Rice Bowl,,,,,,616,60.5,63.6,11.9,6.7,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,1,Montag,training,20:45,M2A,Post-Workout Beef Eggs Skyr Bowl,M2A,Post-Workout Beef Eggs Skyr Bowl,lean_ground_beef_raw,Mageres Hackfleisch,protein,250,g,338,52.5,0,12.5,0,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,1,Montag,training,20:45,M2A,Post-Workout Beef Eggs Skyr Bowl,M2A,Post-Workout Beef Eggs Skyr Bowl,eggs,Eier,protein,2,pcs,156,13.0,1.2,11.0,0,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,1,Montag,training,20:45,M2A,Post-Workout Beef Eggs Skyr Bowl,M2A,Post-Workout Beef Eggs Skyr Bowl,bell_pepper,Paprika,vegetable,200,g,62,2.0,12.0,0.6,4.2,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,1,Montag,training,20:45,M2A,Post-Workout Beef Eggs Skyr Bowl,M2A,Post-Workout Beef Eggs Skyr Bowl,skyr,Skyr,protein,300,g,189,33.0,12.0,0.6,0,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,1,Montag,training,20:45,M2A,Post-Workout Beef Eggs Skyr Bowl,M2A,Post-Workout Beef Eggs Skyr Bowl,berries_frozen,Beeren TK,fruit,100,g,43,1.0,8.0,0.5,4.0,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,1,Montag,training,20:45,M2A,Post-Workout Beef Eggs Skyr Bowl,M2A,Post-Workout Beef Eggs Skyr Bowl,olive_oil,Olivenöl,fat,10,g,90,0,0,10,0,,,,false,,,,
+day_meal_total,1800_kcal_cut_plan_v1,1,Montag,training,20:45,M2A,Post-Workout Beef Eggs Skyr Bowl,M2A,Post-Workout Beef Eggs Skyr Bowl,,,,,,878,101.5,33.2,35.2,8.2,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,1,Montag,training,22:15,SN1,Optional Protein Snack,SN1,Optional Protein Snack,whey,Proteinshake,protein,30,g,120,24.0,3.0,2.0,0,,,,true,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,1,Montag,training,22:15,SN1,Optional Protein Snack,SN1,Optional Protein Snack,almonds,Mandeln,fat,15,g,87,3.2,1.5,7.7,1.8,,,,true,,,,
+day_meal_total,1800_kcal_cut_plan_v1,1,Montag,training,22:15,SN1,Optional Protein Snack,SN1,Optional Protein Snack,,,,,,207,27.2,4.5,9.7,1.8,,,,true,,,,
+day_total_mandatory,1800_kcal_cut_plan_v1,1,Montag,training,,,,,,,,,,,1494,162.0,96.8,47.1,14.9,,,,,,,,Summe ohne optionalen Snack
+day_total_with_optional_snack,1800_kcal_cut_plan_v1,1,Montag,training,,,,,,,,,,,1701,189.2,101.3,56.8,16.7,,,,,,,,Summe mit optionalem Snack
+daily_schedule,1800_kcal_cut_plan_v1,1,Dienstag,training,09:00-17:00,,,,,,,,,,,,,,,,,,,,,,Arbeit
+daily_schedule,1800_kcal_cut_plan_v1,1,Dienstag,training,16:30,M1B,Pre-Workout Turkey Potato Bowl,,,,,,,,,,,,,,,,,,,,Meal 1 / Pre-Workout oder erste Hauptmahlzeit
+daily_schedule,1800_kcal_cut_plan_v1,1,Dienstag,training,18:30,,,,,,,,,,,,,,,,,,,Oberkörper leicht,60,9000,Training oder Aktivität
+daily_schedule,1800_kcal_cut_plan_v1,1,Dienstag,training,20:45,M2A,Post-Workout Beef Eggs Skyr Bowl,,,,,,,,,,,,,,,,,,,,Meal 2 / Post-Workout oder Abendessen
+daily_schedule,1800_kcal_cut_plan_v1,1,Dienstag,training,22:15,SN1,Optional Protein Snack,,,,,,,,,,,,,,,,true,,,,"Nur wenn Hunger, Protein fehlt oder Kalorien noch offen sind"
+day_meal_ingredient,1800_kcal_cut_plan_v1,1,Dienstag,training,16:30,M1B,Pre-Workout Turkey Potato Bowl,M1B,Pre-Workout Turkey Potato Bowl,turkey_breast_raw,Putenbrust,protein,220,g,237,50.6,0,2.2,0,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,1,Dienstag,training,16:30,M1B,Pre-Workout Turkey Potato Bowl,M1B,Pre-Workout Turkey Potato Bowl,potato_boiled,Kartoffeln gekocht,carb,300,g,231,5.7,50.1,0.3,5.4,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,1,Dienstag,training,16:30,M1B,Pre-Workout Turkey Potato Bowl,M1B,Pre-Workout Turkey Potato Bowl,zucchini,Zucchini,vegetable,250,g,42,3.0,7.8,0.8,2.5,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,1,Dienstag,training,16:30,M1B,Pre-Workout Turkey Potato Bowl,M1B,Pre-Workout Turkey Potato Bowl,olive_oil,Olivenöl,fat,6,g,54,0,0,6,0,,,,false,,,,
+day_meal_total,1800_kcal_cut_plan_v1,1,Dienstag,training,16:30,M1B,Pre-Workout Turkey Potato Bowl,M1B,Pre-Workout Turkey Potato Bowl,,,,,,564,59.3,57.9,9.3,7.9,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,1,Dienstag,training,20:45,M2A,Post-Workout Beef Eggs Skyr Bowl,M2A,Post-Workout Beef Eggs Skyr Bowl,lean_ground_beef_raw,Mageres Hackfleisch,protein,250,g,338,52.5,0,12.5,0,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,1,Dienstag,training,20:45,M2A,Post-Workout Beef Eggs Skyr Bowl,M2A,Post-Workout Beef Eggs Skyr Bowl,eggs,Eier,protein,2,pcs,156,13.0,1.2,11.0,0,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,1,Dienstag,training,20:45,M2A,Post-Workout Beef Eggs Skyr Bowl,M2A,Post-Workout Beef Eggs Skyr Bowl,bell_pepper,Paprika,vegetable,200,g,62,2.0,12.0,0.6,4.2,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,1,Dienstag,training,20:45,M2A,Post-Workout Beef Eggs Skyr Bowl,M2A,Post-Workout Beef Eggs Skyr Bowl,skyr,Skyr,protein,300,g,189,33.0,12.0,0.6,0,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,1,Dienstag,training,20:45,M2A,Post-Workout Beef Eggs Skyr Bowl,M2A,Post-Workout Beef Eggs Skyr Bowl,berries_frozen,Beeren TK,fruit,100,g,43,1.0,8.0,0.5,4.0,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,1,Dienstag,training,20:45,M2A,Post-Workout Beef Eggs Skyr Bowl,M2A,Post-Workout Beef Eggs Skyr Bowl,olive_oil,Olivenöl,fat,10,g,90,0,0,10,0,,,,false,,,,
+day_meal_total,1800_kcal_cut_plan_v1,1,Dienstag,training,20:45,M2A,Post-Workout Beef Eggs Skyr Bowl,M2A,Post-Workout Beef Eggs Skyr Bowl,,,,,,878,101.5,33.2,35.2,8.2,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,1,Dienstag,training,22:15,SN1,Optional Protein Snack,SN1,Optional Protein Snack,whey,Proteinshake,protein,30,g,120,24.0,3.0,2.0,0,,,,true,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,1,Dienstag,training,22:15,SN1,Optional Protein Snack,SN1,Optional Protein Snack,almonds,Mandeln,fat,15,g,87,3.2,1.5,7.7,1.8,,,,true,,,,
+day_meal_total,1800_kcal_cut_plan_v1,1,Dienstag,training,22:15,SN1,Optional Protein Snack,SN1,Optional Protein Snack,,,,,,207,27.2,4.5,9.7,1.8,,,,true,,,,
+day_total_mandatory,1800_kcal_cut_plan_v1,1,Dienstag,training,,,,,,,,,,,1442,160.8,91.1,44.5,16.1,,,,,,,,Summe ohne optionalen Snack
+day_total_with_optional_snack,1800_kcal_cut_plan_v1,1,Dienstag,training,,,,,,,,,,,1649,188.0,95.6,54.2,17.9,,,,,,,,Summe mit optionalem Snack
+daily_schedule,1800_kcal_cut_plan_v1,1,Mittwoch,rest,09:00-17:00,,,,,,,,,,,,,,,,,,,,,,Arbeit
+daily_schedule,1800_kcal_cut_plan_v1,1,Mittwoch,rest,16:30,M1B,Pre-Workout Turkey Potato Bowl,,,,,,,,,,,,,,,,,,,,Meal 1 / Pre-Workout oder erste Hauptmahlzeit
+daily_schedule,1800_kcal_cut_plan_v1,1,Mittwoch,rest,18:30,,,,,,,,,,,,,,,,,,,Schritte + Mobility,25,10000,Training oder Aktivität
+daily_schedule,1800_kcal_cut_plan_v1,1,Mittwoch,rest,20:45,M2B,Post-Workout Salmon Eggs Quark Plate,,,,,,,,,,,,,,,,,,,,Meal 2 / Post-Workout oder Abendessen
+daily_schedule,1800_kcal_cut_plan_v1,1,Mittwoch,rest,22:15,SN1,Optional Protein Snack,,,,,,,,,,,,,,,,true,,,,"Nur wenn Hunger, Protein fehlt oder Kalorien noch offen sind"
+day_meal_ingredient,1800_kcal_cut_plan_v1,1,Mittwoch,rest,16:30,M1B,Pre-Workout Turkey Potato Bowl,M1B,Pre-Workout Turkey Potato Bowl,turkey_breast_raw,Putenbrust,protein,220,g,237,50.6,0,2.2,0,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,1,Mittwoch,rest,16:30,M1B,Pre-Workout Turkey Potato Bowl,M1B,Pre-Workout Turkey Potato Bowl,potato_boiled,Kartoffeln gekocht,carb,300,g,231,5.7,50.1,0.3,5.4,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,1,Mittwoch,rest,16:30,M1B,Pre-Workout Turkey Potato Bowl,M1B,Pre-Workout Turkey Potato Bowl,zucchini,Zucchini,vegetable,250,g,42,3.0,7.8,0.8,2.5,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,1,Mittwoch,rest,16:30,M1B,Pre-Workout Turkey Potato Bowl,M1B,Pre-Workout Turkey Potato Bowl,olive_oil,Olivenöl,fat,6,g,54,0,0,6,0,,,,false,,,,
+day_meal_total,1800_kcal_cut_plan_v1,1,Mittwoch,rest,16:30,M1B,Pre-Workout Turkey Potato Bowl,M1B,Pre-Workout Turkey Potato Bowl,,,,,,564,59.3,57.9,9.3,7.9,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,1,Mittwoch,rest,20:45,M2B,Post-Workout Salmon Eggs Quark Plate,M2B,Post-Workout Salmon Eggs Quark Plate,salmon_raw,Lachs,protein,220,g,458,44.0,0,30.8,0,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,1,Mittwoch,rest,20:45,M2B,Post-Workout Salmon Eggs Quark Plate,M2B,Post-Workout Salmon Eggs Quark Plate,eggs,Eier,protein,2,pcs,156,13.0,1.2,11.0,0,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,1,Mittwoch,rest,20:45,M2B,Post-Workout Salmon Eggs Quark Plate,M2B,Post-Workout Salmon Eggs Quark Plate,spinach,Spinat,vegetable,250,g,58,7.3,3.8,1.0,5.5,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,1,Mittwoch,rest,20:45,M2B,Post-Workout Salmon Eggs Quark Plate,M2B,Post-Workout Salmon Eggs Quark Plate,quark_lowfat,Magerquark,protein,250,g,168,30.0,10.0,0.5,0,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,1,Mittwoch,rest,20:45,M2B,Post-Workout Salmon Eggs Quark Plate,M2B,Post-Workout Salmon Eggs Quark Plate,berries_frozen,Beeren TK,fruit,100,g,43,1.0,8.0,0.5,4.0,,,,false,,,,
+day_meal_total,1800_kcal_cut_plan_v1,1,Mittwoch,rest,20:45,M2B,Post-Workout Salmon Eggs Quark Plate,M2B,Post-Workout Salmon Eggs Quark Plate,,,,,,883,95.3,23.0,43.8,9.5,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,1,Mittwoch,rest,22:15,SN1,Optional Protein Snack,SN1,Optional Protein Snack,whey,Proteinshake,protein,30,g,120,24.0,3.0,2.0,0,,,,true,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,1,Mittwoch,rest,22:15,SN1,Optional Protein Snack,SN1,Optional Protein Snack,almonds,Mandeln,fat,15,g,87,3.2,1.5,7.7,1.8,,,,true,,,,
+day_meal_total,1800_kcal_cut_plan_v1,1,Mittwoch,rest,22:15,SN1,Optional Protein Snack,SN1,Optional Protein Snack,,,,,,207,27.2,4.5,9.7,1.8,,,,true,,,,
+day_total_mandatory,1800_kcal_cut_plan_v1,1,Mittwoch,rest,,,,,,,,,,,1447,154.6,80.9,53.1,17.4,,,,,,,,Summe ohne optionalen Snack
+day_total_with_optional_snack,1800_kcal_cut_plan_v1,1,Mittwoch,rest,,,,,,,,,,,1654,181.8,85.4,62.8,19.2,,,,,,,,Summe mit optionalem Snack
+daily_schedule,1800_kcal_cut_plan_v1,1,Donnerstag,training,09:00-17:00,,,,,,,,,,,,,,,,,,,,,,Arbeit
+daily_schedule,1800_kcal_cut_plan_v1,1,Donnerstag,training,16:30,M1A,Pre-Workout Chicken Rice Bowl,,,,,,,,,,,,,,,,,,,,Meal 1 / Pre-Workout oder erste Hauptmahlzeit
+daily_schedule,1800_kcal_cut_plan_v1,1,Donnerstag,training,18:30,,,,,,,,,,,,,,,,,,,Glutes Fokus,70,9000,Training oder Aktivität
+daily_schedule,1800_kcal_cut_plan_v1,1,Donnerstag,training,20:45,M2A,Post-Workout Beef Eggs Skyr Bowl,,,,,,,,,,,,,,,,,,,,Meal 2 / Post-Workout oder Abendessen
+daily_schedule,1800_kcal_cut_plan_v1,1,Donnerstag,training,22:15,SN1,Optional Protein Snack,,,,,,,,,,,,,,,,true,,,,"Nur wenn Hunger, Protein fehlt oder Kalorien noch offen sind"
+day_meal_ingredient,1800_kcal_cut_plan_v1,1,Donnerstag,training,16:30,M1A,Pre-Workout Chicken Rice Bowl,M1A,Pre-Workout Chicken Rice Bowl,chicken_breast_raw,Hähnchenbrust,protein,220,g,242,50.6,0,2.6,0,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,1,Donnerstag,training,16:30,M1A,Pre-Workout Chicken Rice Bowl,M1A,Pre-Workout Chicken Rice Bowl,rice_cooked,Reis gekocht,carb,180,g,234,4.3,50.4,0.5,0.7,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,1,Donnerstag,training,16:30,M1A,Pre-Workout Chicken Rice Bowl,M1A,Pre-Workout Chicken Rice Bowl,broccoli,Brokkoli,vegetable,200,g,68,5.6,13.2,0.8,6.0,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,1,Donnerstag,training,16:30,M1A,Pre-Workout Chicken Rice Bowl,M1A,Pre-Workout Chicken Rice Bowl,olive_oil,Olivenöl,fat,8,g,72,0,0,8,0,,,,false,,,,
+day_meal_total,1800_kcal_cut_plan_v1,1,Donnerstag,training,16:30,M1A,Pre-Workout Chicken Rice Bowl,M1A,Pre-Workout Chicken Rice Bowl,,,,,,616,60.5,63.6,11.9,6.7,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,1,Donnerstag,training,20:45,M2A,Post-Workout Beef Eggs Skyr Bowl,M2A,Post-Workout Beef Eggs Skyr Bowl,lean_ground_beef_raw,Mageres Hackfleisch,protein,250,g,338,52.5,0,12.5,0,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,1,Donnerstag,training,20:45,M2A,Post-Workout Beef Eggs Skyr Bowl,M2A,Post-Workout Beef Eggs Skyr Bowl,eggs,Eier,protein,2,pcs,156,13.0,1.2,11.0,0,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,1,Donnerstag,training,20:45,M2A,Post-Workout Beef Eggs Skyr Bowl,M2A,Post-Workout Beef Eggs Skyr Bowl,bell_pepper,Paprika,vegetable,200,g,62,2.0,12.0,0.6,4.2,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,1,Donnerstag,training,20:45,M2A,Post-Workout Beef Eggs Skyr Bowl,M2A,Post-Workout Beef Eggs Skyr Bowl,skyr,Skyr,protein,300,g,189,33.0,12.0,0.6,0,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,1,Donnerstag,training,20:45,M2A,Post-Workout Beef Eggs Skyr Bowl,M2A,Post-Workout Beef Eggs Skyr Bowl,berries_frozen,Beeren TK,fruit,100,g,43,1.0,8.0,0.5,4.0,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,1,Donnerstag,training,20:45,M2A,Post-Workout Beef Eggs Skyr Bowl,M2A,Post-Workout Beef Eggs Skyr Bowl,olive_oil,Olivenöl,fat,10,g,90,0,0,10,0,,,,false,,,,
+day_meal_total,1800_kcal_cut_plan_v1,1,Donnerstag,training,20:45,M2A,Post-Workout Beef Eggs Skyr Bowl,M2A,Post-Workout Beef Eggs Skyr Bowl,,,,,,878,101.5,33.2,35.2,8.2,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,1,Donnerstag,training,22:15,SN1,Optional Protein Snack,SN1,Optional Protein Snack,whey,Proteinshake,protein,30,g,120,24.0,3.0,2.0,0,,,,true,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,1,Donnerstag,training,22:15,SN1,Optional Protein Snack,SN1,Optional Protein Snack,almonds,Mandeln,fat,15,g,87,3.2,1.5,7.7,1.8,,,,true,,,,
+day_meal_total,1800_kcal_cut_plan_v1,1,Donnerstag,training,22:15,SN1,Optional Protein Snack,SN1,Optional Protein Snack,,,,,,207,27.2,4.5,9.7,1.8,,,,true,,,,
+day_total_mandatory,1800_kcal_cut_plan_v1,1,Donnerstag,training,,,,,,,,,,,1494,162.0,96.8,47.1,14.9,,,,,,,,Summe ohne optionalen Snack
+day_total_with_optional_snack,1800_kcal_cut_plan_v1,1,Donnerstag,training,,,,,,,,,,,1701,189.2,101.3,56.8,16.7,,,,,,,,Summe mit optionalem Snack
+daily_schedule,1800_kcal_cut_plan_v1,1,Freitag,training,09:00-17:00,,,,,,,,,,,,,,,,,,,,,,Arbeit
+daily_schedule,1800_kcal_cut_plan_v1,1,Freitag,training,16:30,M1B,Pre-Workout Turkey Potato Bowl,,,,,,,,,,,,,,,,,,,,Meal 1 / Pre-Workout oder erste Hauptmahlzeit
+daily_schedule,1800_kcal_cut_plan_v1,1,Freitag,training,18:30,,,,,,,,,,,,,,,,,,,Core + lockeres Cardio,50,10000,Training oder Aktivität
+daily_schedule,1800_kcal_cut_plan_v1,1,Freitag,training,20:45,M2A,Post-Workout Beef Eggs Skyr Bowl,,,,,,,,,,,,,,,,,,,,Meal 2 / Post-Workout oder Abendessen
+daily_schedule,1800_kcal_cut_plan_v1,1,Freitag,training,22:15,SN1,Optional Protein Snack,,,,,,,,,,,,,,,,true,,,,"Nur wenn Hunger, Protein fehlt oder Kalorien noch offen sind"
+day_meal_ingredient,1800_kcal_cut_plan_v1,1,Freitag,training,16:30,M1B,Pre-Workout Turkey Potato Bowl,M1B,Pre-Workout Turkey Potato Bowl,turkey_breast_raw,Putenbrust,protein,220,g,237,50.6,0,2.2,0,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,1,Freitag,training,16:30,M1B,Pre-Workout Turkey Potato Bowl,M1B,Pre-Workout Turkey Potato Bowl,potato_boiled,Kartoffeln gekocht,carb,300,g,231,5.7,50.1,0.3,5.4,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,1,Freitag,training,16:30,M1B,Pre-Workout Turkey Potato Bowl,M1B,Pre-Workout Turkey Potato Bowl,zucchini,Zucchini,vegetable,250,g,42,3.0,7.8,0.8,2.5,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,1,Freitag,training,16:30,M1B,Pre-Workout Turkey Potato Bowl,M1B,Pre-Workout Turkey Potato Bowl,olive_oil,Olivenöl,fat,6,g,54,0,0,6,0,,,,false,,,,
+day_meal_total,1800_kcal_cut_plan_v1,1,Freitag,training,16:30,M1B,Pre-Workout Turkey Potato Bowl,M1B,Pre-Workout Turkey Potato Bowl,,,,,,564,59.3,57.9,9.3,7.9,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,1,Freitag,training,20:45,M2A,Post-Workout Beef Eggs Skyr Bowl,M2A,Post-Workout Beef Eggs Skyr Bowl,lean_ground_beef_raw,Mageres Hackfleisch,protein,250,g,338,52.5,0,12.5,0,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,1,Freitag,training,20:45,M2A,Post-Workout Beef Eggs Skyr Bowl,M2A,Post-Workout Beef Eggs Skyr Bowl,eggs,Eier,protein,2,pcs,156,13.0,1.2,11.0,0,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,1,Freitag,training,20:45,M2A,Post-Workout Beef Eggs Skyr Bowl,M2A,Post-Workout Beef Eggs Skyr Bowl,bell_pepper,Paprika,vegetable,200,g,62,2.0,12.0,0.6,4.2,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,1,Freitag,training,20:45,M2A,Post-Workout Beef Eggs Skyr Bowl,M2A,Post-Workout Beef Eggs Skyr Bowl,skyr,Skyr,protein,300,g,189,33.0,12.0,0.6,0,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,1,Freitag,training,20:45,M2A,Post-Workout Beef Eggs Skyr Bowl,M2A,Post-Workout Beef Eggs Skyr Bowl,berries_frozen,Beeren TK,fruit,100,g,43,1.0,8.0,0.5,4.0,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,1,Freitag,training,20:45,M2A,Post-Workout Beef Eggs Skyr Bowl,M2A,Post-Workout Beef Eggs Skyr Bowl,olive_oil,Olivenöl,fat,10,g,90,0,0,10,0,,,,false,,,,
+day_meal_total,1800_kcal_cut_plan_v1,1,Freitag,training,20:45,M2A,Post-Workout Beef Eggs Skyr Bowl,M2A,Post-Workout Beef Eggs Skyr Bowl,,,,,,878,101.5,33.2,35.2,8.2,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,1,Freitag,training,22:15,SN1,Optional Protein Snack,SN1,Optional Protein Snack,whey,Proteinshake,protein,30,g,120,24.0,3.0,2.0,0,,,,true,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,1,Freitag,training,22:15,SN1,Optional Protein Snack,SN1,Optional Protein Snack,almonds,Mandeln,fat,15,g,87,3.2,1.5,7.7,1.8,,,,true,,,,
+day_meal_total,1800_kcal_cut_plan_v1,1,Freitag,training,22:15,SN1,Optional Protein Snack,SN1,Optional Protein Snack,,,,,,207,27.2,4.5,9.7,1.8,,,,true,,,,
+day_total_mandatory,1800_kcal_cut_plan_v1,1,Freitag,training,,,,,,,,,,,1442,160.8,91.1,44.5,16.1,,,,,,,,Summe ohne optionalen Snack
+day_total_with_optional_snack,1800_kcal_cut_plan_v1,1,Freitag,training,,,,,,,,,,,1649,188.0,95.6,54.2,17.9,,,,,,,,Summe mit optionalem Snack
+daily_schedule,1800_kcal_cut_plan_v1,1,Samstag,rest_or_optional,09:00-17:00,,,,,,,,,,,,,,,,,,,,,,Arbeit
+daily_schedule,1800_kcal_cut_plan_v1,1,Samstag,rest_or_optional,16:30,M1A,Pre-Workout Chicken Rice Bowl,,,,,,,,,,,,,,,,,,,,Meal 1 / Pre-Workout oder erste Hauptmahlzeit
+daily_schedule,1800_kcal_cut_plan_v1,1,Samstag,rest_or_optional,18:30,,,,,,,,,,,,,,,,,,,Aktiv erholen oder optional Pump,30,12000,Training oder Aktivität
+daily_schedule,1800_kcal_cut_plan_v1,1,Samstag,rest_or_optional,20:45,M2B,Post-Workout Salmon Eggs Quark Plate,,,,,,,,,,,,,,,,,,,,Meal 2 / Post-Workout oder Abendessen
+daily_schedule,1800_kcal_cut_plan_v1,1,Samstag,rest_or_optional,22:15,SN1,Optional Protein Snack,,,,,,,,,,,,,,,,true,,,,"Nur wenn Hunger, Protein fehlt oder Kalorien noch offen sind"
+day_meal_ingredient,1800_kcal_cut_plan_v1,1,Samstag,rest_or_optional,16:30,M1A,Pre-Workout Chicken Rice Bowl,M1A,Pre-Workout Chicken Rice Bowl,chicken_breast_raw,Hähnchenbrust,protein,220,g,242,50.6,0,2.6,0,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,1,Samstag,rest_or_optional,16:30,M1A,Pre-Workout Chicken Rice Bowl,M1A,Pre-Workout Chicken Rice Bowl,rice_cooked,Reis gekocht,carb,180,g,234,4.3,50.4,0.5,0.7,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,1,Samstag,rest_or_optional,16:30,M1A,Pre-Workout Chicken Rice Bowl,M1A,Pre-Workout Chicken Rice Bowl,broccoli,Brokkoli,vegetable,200,g,68,5.6,13.2,0.8,6.0,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,1,Samstag,rest_or_optional,16:30,M1A,Pre-Workout Chicken Rice Bowl,M1A,Pre-Workout Chicken Rice Bowl,olive_oil,Olivenöl,fat,8,g,72,0,0,8,0,,,,false,,,,
+day_meal_total,1800_kcal_cut_plan_v1,1,Samstag,rest_or_optional,16:30,M1A,Pre-Workout Chicken Rice Bowl,M1A,Pre-Workout Chicken Rice Bowl,,,,,,616,60.5,63.6,11.9,6.7,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,1,Samstag,rest_or_optional,20:45,M2B,Post-Workout Salmon Eggs Quark Plate,M2B,Post-Workout Salmon Eggs Quark Plate,salmon_raw,Lachs,protein,220,g,458,44.0,0,30.8,0,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,1,Samstag,rest_or_optional,20:45,M2B,Post-Workout Salmon Eggs Quark Plate,M2B,Post-Workout Salmon Eggs Quark Plate,eggs,Eier,protein,2,pcs,156,13.0,1.2,11.0,0,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,1,Samstag,rest_or_optional,20:45,M2B,Post-Workout Salmon Eggs Quark Plate,M2B,Post-Workout Salmon Eggs Quark Plate,spinach,Spinat,vegetable,250,g,58,7.3,3.8,1.0,5.5,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,1,Samstag,rest_or_optional,20:45,M2B,Post-Workout Salmon Eggs Quark Plate,M2B,Post-Workout Salmon Eggs Quark Plate,quark_lowfat,Magerquark,protein,250,g,168,30.0,10.0,0.5,0,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,1,Samstag,rest_or_optional,20:45,M2B,Post-Workout Salmon Eggs Quark Plate,M2B,Post-Workout Salmon Eggs Quark Plate,berries_frozen,Beeren TK,fruit,100,g,43,1.0,8.0,0.5,4.0,,,,false,,,,
+day_meal_total,1800_kcal_cut_plan_v1,1,Samstag,rest_or_optional,20:45,M2B,Post-Workout Salmon Eggs Quark Plate,M2B,Post-Workout Salmon Eggs Quark Plate,,,,,,883,95.3,23.0,43.8,9.5,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,1,Samstag,rest_or_optional,22:15,SN1,Optional Protein Snack,SN1,Optional Protein Snack,whey,Proteinshake,protein,30,g,120,24.0,3.0,2.0,0,,,,true,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,1,Samstag,rest_or_optional,22:15,SN1,Optional Protein Snack,SN1,Optional Protein Snack,almonds,Mandeln,fat,15,g,87,3.2,1.5,7.7,1.8,,,,true,,,,
+day_meal_total,1800_kcal_cut_plan_v1,1,Samstag,rest_or_optional,22:15,SN1,Optional Protein Snack,SN1,Optional Protein Snack,,,,,,207,27.2,4.5,9.7,1.8,,,,true,,,,
+day_total_mandatory,1800_kcal_cut_plan_v1,1,Samstag,rest_or_optional,,,,,,,,,,,1499,155.8,86.6,55.7,16.2,,,,,,,,Summe ohne optionalen Snack
+day_total_with_optional_snack,1800_kcal_cut_plan_v1,1,Samstag,rest_or_optional,,,,,,,,,,,1706,183.0,91.1,65.4,18.0,,,,,,,,Summe mit optionalem Snack
+daily_schedule,1800_kcal_cut_plan_v1,1,Sonntag,rest,09:00-17:00,,,,,,,,,,,,,,,,,,,,,,Arbeit
+daily_schedule,1800_kcal_cut_plan_v1,1,Sonntag,rest,16:30,M1B,Pre-Workout Turkey Potato Bowl,,,,,,,,,,,,,,,,,,,,Meal 1 / Pre-Workout oder erste Hauptmahlzeit
+daily_schedule,1800_kcal_cut_plan_v1,1,Sonntag,rest,18:30,,,,,,,,,,,,,,,,,,,Meal Prep + Spaziergang,20,10000,Training oder Aktivität
+daily_schedule,1800_kcal_cut_plan_v1,1,Sonntag,rest,20:45,M2B,Post-Workout Salmon Eggs Quark Plate,,,,,,,,,,,,,,,,,,,,Meal 2 / Post-Workout oder Abendessen
+daily_schedule,1800_kcal_cut_plan_v1,1,Sonntag,rest,22:15,SN1,Optional Protein Snack,,,,,,,,,,,,,,,,true,,,,"Nur wenn Hunger, Protein fehlt oder Kalorien noch offen sind"
+day_meal_ingredient,1800_kcal_cut_plan_v1,1,Sonntag,rest,16:30,M1B,Pre-Workout Turkey Potato Bowl,M1B,Pre-Workout Turkey Potato Bowl,turkey_breast_raw,Putenbrust,protein,220,g,237,50.6,0,2.2,0,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,1,Sonntag,rest,16:30,M1B,Pre-Workout Turkey Potato Bowl,M1B,Pre-Workout Turkey Potato Bowl,potato_boiled,Kartoffeln gekocht,carb,300,g,231,5.7,50.1,0.3,5.4,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,1,Sonntag,rest,16:30,M1B,Pre-Workout Turkey Potato Bowl,M1B,Pre-Workout Turkey Potato Bowl,zucchini,Zucchini,vegetable,250,g,42,3.0,7.8,0.8,2.5,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,1,Sonntag,rest,16:30,M1B,Pre-Workout Turkey Potato Bowl,M1B,Pre-Workout Turkey Potato Bowl,olive_oil,Olivenöl,fat,6,g,54,0,0,6,0,,,,false,,,,
+day_meal_total,1800_kcal_cut_plan_v1,1,Sonntag,rest,16:30,M1B,Pre-Workout Turkey Potato Bowl,M1B,Pre-Workout Turkey Potato Bowl,,,,,,564,59.3,57.9,9.3,7.9,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,1,Sonntag,rest,20:45,M2B,Post-Workout Salmon Eggs Quark Plate,M2B,Post-Workout Salmon Eggs Quark Plate,salmon_raw,Lachs,protein,220,g,458,44.0,0,30.8,0,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,1,Sonntag,rest,20:45,M2B,Post-Workout Salmon Eggs Quark Plate,M2B,Post-Workout Salmon Eggs Quark Plate,eggs,Eier,protein,2,pcs,156,13.0,1.2,11.0,0,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,1,Sonntag,rest,20:45,M2B,Post-Workout Salmon Eggs Quark Plate,M2B,Post-Workout Salmon Eggs Quark Plate,spinach,Spinat,vegetable,250,g,58,7.3,3.8,1.0,5.5,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,1,Sonntag,rest,20:45,M2B,Post-Workout Salmon Eggs Quark Plate,M2B,Post-Workout Salmon Eggs Quark Plate,quark_lowfat,Magerquark,protein,250,g,168,30.0,10.0,0.5,0,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,1,Sonntag,rest,20:45,M2B,Post-Workout Salmon Eggs Quark Plate,M2B,Post-Workout Salmon Eggs Quark Plate,berries_frozen,Beeren TK,fruit,100,g,43,1.0,8.0,0.5,4.0,,,,false,,,,
+day_meal_total,1800_kcal_cut_plan_v1,1,Sonntag,rest,20:45,M2B,Post-Workout Salmon Eggs Quark Plate,M2B,Post-Workout Salmon Eggs Quark Plate,,,,,,883,95.3,23.0,43.8,9.5,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,1,Sonntag,rest,22:15,SN1,Optional Protein Snack,SN1,Optional Protein Snack,whey,Proteinshake,protein,30,g,120,24.0,3.0,2.0,0,,,,true,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,1,Sonntag,rest,22:15,SN1,Optional Protein Snack,SN1,Optional Protein Snack,almonds,Mandeln,fat,15,g,87,3.2,1.5,7.7,1.8,,,,true,,,,
+day_meal_total,1800_kcal_cut_plan_v1,1,Sonntag,rest,22:15,SN1,Optional Protein Snack,SN1,Optional Protein Snack,,,,,,207,27.2,4.5,9.7,1.8,,,,true,,,,
+day_total_mandatory,1800_kcal_cut_plan_v1,1,Sonntag,rest,,,,,,,,,,,1447,154.6,80.9,53.1,17.4,,,,,,,,Summe ohne optionalen Snack
+day_total_with_optional_snack,1800_kcal_cut_plan_v1,1,Sonntag,rest,,,,,,,,,,,1654,181.8,85.4,62.8,19.2,,,,,,,,Summe mit optionalem Snack
+daily_schedule,1800_kcal_cut_plan_v1,2,Montag,training,09:00-17:00,,,,,,,,,,,,,,,,,,,,,,Arbeit
+daily_schedule,1800_kcal_cut_plan_v1,2,Montag,training,16:30,M1A,Pre-Workout Chicken Rice Bowl,,,,,,,,,,,,,,,,,,,,Meal 1 / Pre-Workout oder erste Hauptmahlzeit
+daily_schedule,1800_kcal_cut_plan_v1,2,Montag,training,18:30,,,,,,,,,,,,,,,,,,,Glutes & Beine,70,9000,Training oder Aktivität
+daily_schedule,1800_kcal_cut_plan_v1,2,Montag,training,20:45,M2A,Post-Workout Beef Eggs Skyr Bowl,,,,,,,,,,,,,,,,,,,,Meal 2 / Post-Workout oder Abendessen
+daily_schedule,1800_kcal_cut_plan_v1,2,Montag,training,22:15,SN1,Optional Protein Snack,,,,,,,,,,,,,,,,true,,,,"Nur wenn Hunger, Protein fehlt oder Kalorien noch offen sind"
+day_meal_ingredient,1800_kcal_cut_plan_v1,2,Montag,training,16:30,M1A,Pre-Workout Chicken Rice Bowl,M1A,Pre-Workout Chicken Rice Bowl,chicken_breast_raw,Hähnchenbrust,protein,220,g,242,50.6,0,2.6,0,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,2,Montag,training,16:30,M1A,Pre-Workout Chicken Rice Bowl,M1A,Pre-Workout Chicken Rice Bowl,rice_cooked,Reis gekocht,carb,180,g,234,4.3,50.4,0.5,0.7,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,2,Montag,training,16:30,M1A,Pre-Workout Chicken Rice Bowl,M1A,Pre-Workout Chicken Rice Bowl,broccoli,Brokkoli,vegetable,200,g,68,5.6,13.2,0.8,6.0,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,2,Montag,training,16:30,M1A,Pre-Workout Chicken Rice Bowl,M1A,Pre-Workout Chicken Rice Bowl,olive_oil,Olivenöl,fat,8,g,72,0,0,8,0,,,,false,,,,
+day_meal_total,1800_kcal_cut_plan_v1,2,Montag,training,16:30,M1A,Pre-Workout Chicken Rice Bowl,M1A,Pre-Workout Chicken Rice Bowl,,,,,,616,60.5,63.6,11.9,6.7,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,2,Montag,training,20:45,M2A,Post-Workout Beef Eggs Skyr Bowl,M2A,Post-Workout Beef Eggs Skyr Bowl,lean_ground_beef_raw,Mageres Hackfleisch,protein,250,g,338,52.5,0,12.5,0,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,2,Montag,training,20:45,M2A,Post-Workout Beef Eggs Skyr Bowl,M2A,Post-Workout Beef Eggs Skyr Bowl,eggs,Eier,protein,2,pcs,156,13.0,1.2,11.0,0,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,2,Montag,training,20:45,M2A,Post-Workout Beef Eggs Skyr Bowl,M2A,Post-Workout Beef Eggs Skyr Bowl,bell_pepper,Paprika,vegetable,200,g,62,2.0,12.0,0.6,4.2,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,2,Montag,training,20:45,M2A,Post-Workout Beef Eggs Skyr Bowl,M2A,Post-Workout Beef Eggs Skyr Bowl,skyr,Skyr,protein,300,g,189,33.0,12.0,0.6,0,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,2,Montag,training,20:45,M2A,Post-Workout Beef Eggs Skyr Bowl,M2A,Post-Workout Beef Eggs Skyr Bowl,berries_frozen,Beeren TK,fruit,100,g,43,1.0,8.0,0.5,4.0,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,2,Montag,training,20:45,M2A,Post-Workout Beef Eggs Skyr Bowl,M2A,Post-Workout Beef Eggs Skyr Bowl,olive_oil,Olivenöl,fat,10,g,90,0,0,10,0,,,,false,,,,
+day_meal_total,1800_kcal_cut_plan_v1,2,Montag,training,20:45,M2A,Post-Workout Beef Eggs Skyr Bowl,M2A,Post-Workout Beef Eggs Skyr Bowl,,,,,,878,101.5,33.2,35.2,8.2,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,2,Montag,training,22:15,SN1,Optional Protein Snack,SN1,Optional Protein Snack,whey,Proteinshake,protein,30,g,120,24.0,3.0,2.0,0,,,,true,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,2,Montag,training,22:15,SN1,Optional Protein Snack,SN1,Optional Protein Snack,almonds,Mandeln,fat,15,g,87,3.2,1.5,7.7,1.8,,,,true,,,,
+day_meal_total,1800_kcal_cut_plan_v1,2,Montag,training,22:15,SN1,Optional Protein Snack,SN1,Optional Protein Snack,,,,,,207,27.2,4.5,9.7,1.8,,,,true,,,,
+day_total_mandatory,1800_kcal_cut_plan_v1,2,Montag,training,,,,,,,,,,,1494,162.0,96.8,47.1,14.9,,,,,,,,Summe ohne optionalen Snack
+day_total_with_optional_snack,1800_kcal_cut_plan_v1,2,Montag,training,,,,,,,,,,,1701,189.2,101.3,56.8,16.7,,,,,,,,Summe mit optionalem Snack
+daily_schedule,1800_kcal_cut_plan_v1,2,Dienstag,training,09:00-17:00,,,,,,,,,,,,,,,,,,,,,,Arbeit
+daily_schedule,1800_kcal_cut_plan_v1,2,Dienstag,training,16:30,M1B,Pre-Workout Turkey Potato Bowl,,,,,,,,,,,,,,,,,,,,Meal 1 / Pre-Workout oder erste Hauptmahlzeit
+daily_schedule,1800_kcal_cut_plan_v1,2,Dienstag,training,18:30,,,,,,,,,,,,,,,,,,,Oberkörper leicht,60,9000,Training oder Aktivität
+daily_schedule,1800_kcal_cut_plan_v1,2,Dienstag,training,20:45,M2A,Post-Workout Beef Eggs Skyr Bowl,,,,,,,,,,,,,,,,,,,,Meal 2 / Post-Workout oder Abendessen
+daily_schedule,1800_kcal_cut_plan_v1,2,Dienstag,training,22:15,SN1,Optional Protein Snack,,,,,,,,,,,,,,,,true,,,,"Nur wenn Hunger, Protein fehlt oder Kalorien noch offen sind"
+day_meal_ingredient,1800_kcal_cut_plan_v1,2,Dienstag,training,16:30,M1B,Pre-Workout Turkey Potato Bowl,M1B,Pre-Workout Turkey Potato Bowl,turkey_breast_raw,Putenbrust,protein,220,g,237,50.6,0,2.2,0,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,2,Dienstag,training,16:30,M1B,Pre-Workout Turkey Potato Bowl,M1B,Pre-Workout Turkey Potato Bowl,potato_boiled,Kartoffeln gekocht,carb,300,g,231,5.7,50.1,0.3,5.4,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,2,Dienstag,training,16:30,M1B,Pre-Workout Turkey Potato Bowl,M1B,Pre-Workout Turkey Potato Bowl,zucchini,Zucchini,vegetable,250,g,42,3.0,7.8,0.8,2.5,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,2,Dienstag,training,16:30,M1B,Pre-Workout Turkey Potato Bowl,M1B,Pre-Workout Turkey Potato Bowl,olive_oil,Olivenöl,fat,6,g,54,0,0,6,0,,,,false,,,,
+day_meal_total,1800_kcal_cut_plan_v1,2,Dienstag,training,16:30,M1B,Pre-Workout Turkey Potato Bowl,M1B,Pre-Workout Turkey Potato Bowl,,,,,,564,59.3,57.9,9.3,7.9,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,2,Dienstag,training,20:45,M2A,Post-Workout Beef Eggs Skyr Bowl,M2A,Post-Workout Beef Eggs Skyr Bowl,lean_ground_beef_raw,Mageres Hackfleisch,protein,250,g,338,52.5,0,12.5,0,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,2,Dienstag,training,20:45,M2A,Post-Workout Beef Eggs Skyr Bowl,M2A,Post-Workout Beef Eggs Skyr Bowl,eggs,Eier,protein,2,pcs,156,13.0,1.2,11.0,0,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,2,Dienstag,training,20:45,M2A,Post-Workout Beef Eggs Skyr Bowl,M2A,Post-Workout Beef Eggs Skyr Bowl,bell_pepper,Paprika,vegetable,200,g,62,2.0,12.0,0.6,4.2,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,2,Dienstag,training,20:45,M2A,Post-Workout Beef Eggs Skyr Bowl,M2A,Post-Workout Beef Eggs Skyr Bowl,skyr,Skyr,protein,300,g,189,33.0,12.0,0.6,0,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,2,Dienstag,training,20:45,M2A,Post-Workout Beef Eggs Skyr Bowl,M2A,Post-Workout Beef Eggs Skyr Bowl,berries_frozen,Beeren TK,fruit,100,g,43,1.0,8.0,0.5,4.0,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,2,Dienstag,training,20:45,M2A,Post-Workout Beef Eggs Skyr Bowl,M2A,Post-Workout Beef Eggs Skyr Bowl,olive_oil,Olivenöl,fat,10,g,90,0,0,10,0,,,,false,,,,
+day_meal_total,1800_kcal_cut_plan_v1,2,Dienstag,training,20:45,M2A,Post-Workout Beef Eggs Skyr Bowl,M2A,Post-Workout Beef Eggs Skyr Bowl,,,,,,878,101.5,33.2,35.2,8.2,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,2,Dienstag,training,22:15,SN1,Optional Protein Snack,SN1,Optional Protein Snack,whey,Proteinshake,protein,30,g,120,24.0,3.0,2.0,0,,,,true,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,2,Dienstag,training,22:15,SN1,Optional Protein Snack,SN1,Optional Protein Snack,almonds,Mandeln,fat,15,g,87,3.2,1.5,7.7,1.8,,,,true,,,,
+day_meal_total,1800_kcal_cut_plan_v1,2,Dienstag,training,22:15,SN1,Optional Protein Snack,SN1,Optional Protein Snack,,,,,,207,27.2,4.5,9.7,1.8,,,,true,,,,
+day_total_mandatory,1800_kcal_cut_plan_v1,2,Dienstag,training,,,,,,,,,,,1442,160.8,91.1,44.5,16.1,,,,,,,,Summe ohne optionalen Snack
+day_total_with_optional_snack,1800_kcal_cut_plan_v1,2,Dienstag,training,,,,,,,,,,,1649,188.0,95.6,54.2,17.9,,,,,,,,Summe mit optionalem Snack
+daily_schedule,1800_kcal_cut_plan_v1,2,Mittwoch,rest,09:00-17:00,,,,,,,,,,,,,,,,,,,,,,Arbeit
+daily_schedule,1800_kcal_cut_plan_v1,2,Mittwoch,rest,16:30,M1B,Pre-Workout Turkey Potato Bowl,,,,,,,,,,,,,,,,,,,,Meal 1 / Pre-Workout oder erste Hauptmahlzeit
+daily_schedule,1800_kcal_cut_plan_v1,2,Mittwoch,rest,18:30,,,,,,,,,,,,,,,,,,,Schritte + Mobility,25,10000,Training oder Aktivität
+daily_schedule,1800_kcal_cut_plan_v1,2,Mittwoch,rest,20:45,M2B,Post-Workout Salmon Eggs Quark Plate,,,,,,,,,,,,,,,,,,,,Meal 2 / Post-Workout oder Abendessen
+daily_schedule,1800_kcal_cut_plan_v1,2,Mittwoch,rest,22:15,SN1,Optional Protein Snack,,,,,,,,,,,,,,,,true,,,,"Nur wenn Hunger, Protein fehlt oder Kalorien noch offen sind"
+day_meal_ingredient,1800_kcal_cut_plan_v1,2,Mittwoch,rest,16:30,M1B,Pre-Workout Turkey Potato Bowl,M1B,Pre-Workout Turkey Potato Bowl,turkey_breast_raw,Putenbrust,protein,220,g,237,50.6,0,2.2,0,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,2,Mittwoch,rest,16:30,M1B,Pre-Workout Turkey Potato Bowl,M1B,Pre-Workout Turkey Potato Bowl,potato_boiled,Kartoffeln gekocht,carb,300,g,231,5.7,50.1,0.3,5.4,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,2,Mittwoch,rest,16:30,M1B,Pre-Workout Turkey Potato Bowl,M1B,Pre-Workout Turkey Potato Bowl,zucchini,Zucchini,vegetable,250,g,42,3.0,7.8,0.8,2.5,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,2,Mittwoch,rest,16:30,M1B,Pre-Workout Turkey Potato Bowl,M1B,Pre-Workout Turkey Potato Bowl,olive_oil,Olivenöl,fat,6,g,54,0,0,6,0,,,,false,,,,
+day_meal_total,1800_kcal_cut_plan_v1,2,Mittwoch,rest,16:30,M1B,Pre-Workout Turkey Potato Bowl,M1B,Pre-Workout Turkey Potato Bowl,,,,,,564,59.3,57.9,9.3,7.9,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,2,Mittwoch,rest,20:45,M2B,Post-Workout Salmon Eggs Quark Plate,M2B,Post-Workout Salmon Eggs Quark Plate,salmon_raw,Lachs,protein,220,g,458,44.0,0,30.8,0,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,2,Mittwoch,rest,20:45,M2B,Post-Workout Salmon Eggs Quark Plate,M2B,Post-Workout Salmon Eggs Quark Plate,eggs,Eier,protein,2,pcs,156,13.0,1.2,11.0,0,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,2,Mittwoch,rest,20:45,M2B,Post-Workout Salmon Eggs Quark Plate,M2B,Post-Workout Salmon Eggs Quark Plate,spinach,Spinat,vegetable,250,g,58,7.3,3.8,1.0,5.5,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,2,Mittwoch,rest,20:45,M2B,Post-Workout Salmon Eggs Quark Plate,M2B,Post-Workout Salmon Eggs Quark Plate,quark_lowfat,Magerquark,protein,250,g,168,30.0,10.0,0.5,0,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,2,Mittwoch,rest,20:45,M2B,Post-Workout Salmon Eggs Quark Plate,M2B,Post-Workout Salmon Eggs Quark Plate,berries_frozen,Beeren TK,fruit,100,g,43,1.0,8.0,0.5,4.0,,,,false,,,,
+day_meal_total,1800_kcal_cut_plan_v1,2,Mittwoch,rest,20:45,M2B,Post-Workout Salmon Eggs Quark Plate,M2B,Post-Workout Salmon Eggs Quark Plate,,,,,,883,95.3,23.0,43.8,9.5,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,2,Mittwoch,rest,22:15,SN1,Optional Protein Snack,SN1,Optional Protein Snack,whey,Proteinshake,protein,30,g,120,24.0,3.0,2.0,0,,,,true,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,2,Mittwoch,rest,22:15,SN1,Optional Protein Snack,SN1,Optional Protein Snack,almonds,Mandeln,fat,15,g,87,3.2,1.5,7.7,1.8,,,,true,,,,
+day_meal_total,1800_kcal_cut_plan_v1,2,Mittwoch,rest,22:15,SN1,Optional Protein Snack,SN1,Optional Protein Snack,,,,,,207,27.2,4.5,9.7,1.8,,,,true,,,,
+day_total_mandatory,1800_kcal_cut_plan_v1,2,Mittwoch,rest,,,,,,,,,,,1447,154.6,80.9,53.1,17.4,,,,,,,,Summe ohne optionalen Snack
+day_total_with_optional_snack,1800_kcal_cut_plan_v1,2,Mittwoch,rest,,,,,,,,,,,1654,181.8,85.4,62.8,19.2,,,,,,,,Summe mit optionalem Snack
+daily_schedule,1800_kcal_cut_plan_v1,2,Donnerstag,training,09:00-17:00,,,,,,,,,,,,,,,,,,,,,,Arbeit
+daily_schedule,1800_kcal_cut_plan_v1,2,Donnerstag,training,16:30,M1A,Pre-Workout Chicken Rice Bowl,,,,,,,,,,,,,,,,,,,,Meal 1 / Pre-Workout oder erste Hauptmahlzeit
+daily_schedule,1800_kcal_cut_plan_v1,2,Donnerstag,training,18:30,,,,,,,,,,,,,,,,,,,Glutes Fokus,70,9000,Training oder Aktivität
+daily_schedule,1800_kcal_cut_plan_v1,2,Donnerstag,training,20:45,M2A,Post-Workout Beef Eggs Skyr Bowl,,,,,,,,,,,,,,,,,,,,Meal 2 / Post-Workout oder Abendessen
+daily_schedule,1800_kcal_cut_plan_v1,2,Donnerstag,training,22:15,SN1,Optional Protein Snack,,,,,,,,,,,,,,,,true,,,,"Nur wenn Hunger, Protein fehlt oder Kalorien noch offen sind"
+day_meal_ingredient,1800_kcal_cut_plan_v1,2,Donnerstag,training,16:30,M1A,Pre-Workout Chicken Rice Bowl,M1A,Pre-Workout Chicken Rice Bowl,chicken_breast_raw,Hähnchenbrust,protein,220,g,242,50.6,0,2.6,0,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,2,Donnerstag,training,16:30,M1A,Pre-Workout Chicken Rice Bowl,M1A,Pre-Workout Chicken Rice Bowl,rice_cooked,Reis gekocht,carb,180,g,234,4.3,50.4,0.5,0.7,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,2,Donnerstag,training,16:30,M1A,Pre-Workout Chicken Rice Bowl,M1A,Pre-Workout Chicken Rice Bowl,broccoli,Brokkoli,vegetable,200,g,68,5.6,13.2,0.8,6.0,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,2,Donnerstag,training,16:30,M1A,Pre-Workout Chicken Rice Bowl,M1A,Pre-Workout Chicken Rice Bowl,olive_oil,Olivenöl,fat,8,g,72,0,0,8,0,,,,false,,,,
+day_meal_total,1800_kcal_cut_plan_v1,2,Donnerstag,training,16:30,M1A,Pre-Workout Chicken Rice Bowl,M1A,Pre-Workout Chicken Rice Bowl,,,,,,616,60.5,63.6,11.9,6.7,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,2,Donnerstag,training,20:45,M2A,Post-Workout Beef Eggs Skyr Bowl,M2A,Post-Workout Beef Eggs Skyr Bowl,lean_ground_beef_raw,Mageres Hackfleisch,protein,250,g,338,52.5,0,12.5,0,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,2,Donnerstag,training,20:45,M2A,Post-Workout Beef Eggs Skyr Bowl,M2A,Post-Workout Beef Eggs Skyr Bowl,eggs,Eier,protein,2,pcs,156,13.0,1.2,11.0,0,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,2,Donnerstag,training,20:45,M2A,Post-Workout Beef Eggs Skyr Bowl,M2A,Post-Workout Beef Eggs Skyr Bowl,bell_pepper,Paprika,vegetable,200,g,62,2.0,12.0,0.6,4.2,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,2,Donnerstag,training,20:45,M2A,Post-Workout Beef Eggs Skyr Bowl,M2A,Post-Workout Beef Eggs Skyr Bowl,skyr,Skyr,protein,300,g,189,33.0,12.0,0.6,0,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,2,Donnerstag,training,20:45,M2A,Post-Workout Beef Eggs Skyr Bowl,M2A,Post-Workout Beef Eggs Skyr Bowl,berries_frozen,Beeren TK,fruit,100,g,43,1.0,8.0,0.5,4.0,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,2,Donnerstag,training,20:45,M2A,Post-Workout Beef Eggs Skyr Bowl,M2A,Post-Workout Beef Eggs Skyr Bowl,olive_oil,Olivenöl,fat,10,g,90,0,0,10,0,,,,false,,,,
+day_meal_total,1800_kcal_cut_plan_v1,2,Donnerstag,training,20:45,M2A,Post-Workout Beef Eggs Skyr Bowl,M2A,Post-Workout Beef Eggs Skyr Bowl,,,,,,878,101.5,33.2,35.2,8.2,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,2,Donnerstag,training,22:15,SN1,Optional Protein Snack,SN1,Optional Protein Snack,whey,Proteinshake,protein,30,g,120,24.0,3.0,2.0,0,,,,true,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,2,Donnerstag,training,22:15,SN1,Optional Protein Snack,SN1,Optional Protein Snack,almonds,Mandeln,fat,15,g,87,3.2,1.5,7.7,1.8,,,,true,,,,
+day_meal_total,1800_kcal_cut_plan_v1,2,Donnerstag,training,22:15,SN1,Optional Protein Snack,SN1,Optional Protein Snack,,,,,,207,27.2,4.5,9.7,1.8,,,,true,,,,
+day_total_mandatory,1800_kcal_cut_plan_v1,2,Donnerstag,training,,,,,,,,,,,1494,162.0,96.8,47.1,14.9,,,,,,,,Summe ohne optionalen Snack
+day_total_with_optional_snack,1800_kcal_cut_plan_v1,2,Donnerstag,training,,,,,,,,,,,1701,189.2,101.3,56.8,16.7,,,,,,,,Summe mit optionalem Snack
+daily_schedule,1800_kcal_cut_plan_v1,2,Freitag,training,09:00-17:00,,,,,,,,,,,,,,,,,,,,,,Arbeit
+daily_schedule,1800_kcal_cut_plan_v1,2,Freitag,training,16:30,M1B,Pre-Workout Turkey Potato Bowl,,,,,,,,,,,,,,,,,,,,Meal 1 / Pre-Workout oder erste Hauptmahlzeit
+daily_schedule,1800_kcal_cut_plan_v1,2,Freitag,training,18:30,,,,,,,,,,,,,,,,,,,Core + lockeres Cardio,50,10000,Training oder Aktivität
+daily_schedule,1800_kcal_cut_plan_v1,2,Freitag,training,20:45,M2A,Post-Workout Beef Eggs Skyr Bowl,,,,,,,,,,,,,,,,,,,,Meal 2 / Post-Workout oder Abendessen
+daily_schedule,1800_kcal_cut_plan_v1,2,Freitag,training,22:15,SN1,Optional Protein Snack,,,,,,,,,,,,,,,,true,,,,"Nur wenn Hunger, Protein fehlt oder Kalorien noch offen sind"
+day_meal_ingredient,1800_kcal_cut_plan_v1,2,Freitag,training,16:30,M1B,Pre-Workout Turkey Potato Bowl,M1B,Pre-Workout Turkey Potato Bowl,turkey_breast_raw,Putenbrust,protein,220,g,237,50.6,0,2.2,0,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,2,Freitag,training,16:30,M1B,Pre-Workout Turkey Potato Bowl,M1B,Pre-Workout Turkey Potato Bowl,potato_boiled,Kartoffeln gekocht,carb,300,g,231,5.7,50.1,0.3,5.4,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,2,Freitag,training,16:30,M1B,Pre-Workout Turkey Potato Bowl,M1B,Pre-Workout Turkey Potato Bowl,zucchini,Zucchini,vegetable,250,g,42,3.0,7.8,0.8,2.5,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,2,Freitag,training,16:30,M1B,Pre-Workout Turkey Potato Bowl,M1B,Pre-Workout Turkey Potato Bowl,olive_oil,Olivenöl,fat,6,g,54,0,0,6,0,,,,false,,,,
+day_meal_total,1800_kcal_cut_plan_v1,2,Freitag,training,16:30,M1B,Pre-Workout Turkey Potato Bowl,M1B,Pre-Workout Turkey Potato Bowl,,,,,,564,59.3,57.9,9.3,7.9,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,2,Freitag,training,20:45,M2A,Post-Workout Beef Eggs Skyr Bowl,M2A,Post-Workout Beef Eggs Skyr Bowl,lean_ground_beef_raw,Mageres Hackfleisch,protein,250,g,338,52.5,0,12.5,0,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,2,Freitag,training,20:45,M2A,Post-Workout Beef Eggs Skyr Bowl,M2A,Post-Workout Beef Eggs Skyr Bowl,eggs,Eier,protein,2,pcs,156,13.0,1.2,11.0,0,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,2,Freitag,training,20:45,M2A,Post-Workout Beef Eggs Skyr Bowl,M2A,Post-Workout Beef Eggs Skyr Bowl,bell_pepper,Paprika,vegetable,200,g,62,2.0,12.0,0.6,4.2,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,2,Freitag,training,20:45,M2A,Post-Workout Beef Eggs Skyr Bowl,M2A,Post-Workout Beef Eggs Skyr Bowl,skyr,Skyr,protein,300,g,189,33.0,12.0,0.6,0,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,2,Freitag,training,20:45,M2A,Post-Workout Beef Eggs Skyr Bowl,M2A,Post-Workout Beef Eggs Skyr Bowl,berries_frozen,Beeren TK,fruit,100,g,43,1.0,8.0,0.5,4.0,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,2,Freitag,training,20:45,M2A,Post-Workout Beef Eggs Skyr Bowl,M2A,Post-Workout Beef Eggs Skyr Bowl,olive_oil,Olivenöl,fat,10,g,90,0,0,10,0,,,,false,,,,
+day_meal_total,1800_kcal_cut_plan_v1,2,Freitag,training,20:45,M2A,Post-Workout Beef Eggs Skyr Bowl,M2A,Post-Workout Beef Eggs Skyr Bowl,,,,,,878,101.5,33.2,35.2,8.2,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,2,Freitag,training,22:15,SN1,Optional Protein Snack,SN1,Optional Protein Snack,whey,Proteinshake,protein,30,g,120,24.0,3.0,2.0,0,,,,true,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,2,Freitag,training,22:15,SN1,Optional Protein Snack,SN1,Optional Protein Snack,almonds,Mandeln,fat,15,g,87,3.2,1.5,7.7,1.8,,,,true,,,,
+day_meal_total,1800_kcal_cut_plan_v1,2,Freitag,training,22:15,SN1,Optional Protein Snack,SN1,Optional Protein Snack,,,,,,207,27.2,4.5,9.7,1.8,,,,true,,,,
+day_total_mandatory,1800_kcal_cut_plan_v1,2,Freitag,training,,,,,,,,,,,1442,160.8,91.1,44.5,16.1,,,,,,,,Summe ohne optionalen Snack
+day_total_with_optional_snack,1800_kcal_cut_plan_v1,2,Freitag,training,,,,,,,,,,,1649,188.0,95.6,54.2,17.9,,,,,,,,Summe mit optionalem Snack
+daily_schedule,1800_kcal_cut_plan_v1,2,Samstag,rest_or_optional,09:00-17:00,,,,,,,,,,,,,,,,,,,,,,Arbeit
+daily_schedule,1800_kcal_cut_plan_v1,2,Samstag,rest_or_optional,16:30,M1A,Pre-Workout Chicken Rice Bowl,,,,,,,,,,,,,,,,,,,,Meal 1 / Pre-Workout oder erste Hauptmahlzeit
+daily_schedule,1800_kcal_cut_plan_v1,2,Samstag,rest_or_optional,18:30,,,,,,,,,,,,,,,,,,,Aktiv erholen oder optional Pump,30,12000,Training oder Aktivität
+daily_schedule,1800_kcal_cut_plan_v1,2,Samstag,rest_or_optional,20:45,M2B,Post-Workout Salmon Eggs Quark Plate,,,,,,,,,,,,,,,,,,,,Meal 2 / Post-Workout oder Abendessen
+daily_schedule,1800_kcal_cut_plan_v1,2,Samstag,rest_or_optional,22:15,SN1,Optional Protein Snack,,,,,,,,,,,,,,,,true,,,,"Nur wenn Hunger, Protein fehlt oder Kalorien noch offen sind"
+day_meal_ingredient,1800_kcal_cut_plan_v1,2,Samstag,rest_or_optional,16:30,M1A,Pre-Workout Chicken Rice Bowl,M1A,Pre-Workout Chicken Rice Bowl,chicken_breast_raw,Hähnchenbrust,protein,220,g,242,50.6,0,2.6,0,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,2,Samstag,rest_or_optional,16:30,M1A,Pre-Workout Chicken Rice Bowl,M1A,Pre-Workout Chicken Rice Bowl,rice_cooked,Reis gekocht,carb,180,g,234,4.3,50.4,0.5,0.7,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,2,Samstag,rest_or_optional,16:30,M1A,Pre-Workout Chicken Rice Bowl,M1A,Pre-Workout Chicken Rice Bowl,broccoli,Brokkoli,vegetable,200,g,68,5.6,13.2,0.8,6.0,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,2,Samstag,rest_or_optional,16:30,M1A,Pre-Workout Chicken Rice Bowl,M1A,Pre-Workout Chicken Rice Bowl,olive_oil,Olivenöl,fat,8,g,72,0,0,8,0,,,,false,,,,
+day_meal_total,1800_kcal_cut_plan_v1,2,Samstag,rest_or_optional,16:30,M1A,Pre-Workout Chicken Rice Bowl,M1A,Pre-Workout Chicken Rice Bowl,,,,,,616,60.5,63.6,11.9,6.7,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,2,Samstag,rest_or_optional,20:45,M2B,Post-Workout Salmon Eggs Quark Plate,M2B,Post-Workout Salmon Eggs Quark Plate,salmon_raw,Lachs,protein,220,g,458,44.0,0,30.8,0,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,2,Samstag,rest_or_optional,20:45,M2B,Post-Workout Salmon Eggs Quark Plate,M2B,Post-Workout Salmon Eggs Quark Plate,eggs,Eier,protein,2,pcs,156,13.0,1.2,11.0,0,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,2,Samstag,rest_or_optional,20:45,M2B,Post-Workout Salmon Eggs Quark Plate,M2B,Post-Workout Salmon Eggs Quark Plate,spinach,Spinat,vegetable,250,g,58,7.3,3.8,1.0,5.5,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,2,Samstag,rest_or_optional,20:45,M2B,Post-Workout Salmon Eggs Quark Plate,M2B,Post-Workout Salmon Eggs Quark Plate,quark_lowfat,Magerquark,protein,250,g,168,30.0,10.0,0.5,0,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,2,Samstag,rest_or_optional,20:45,M2B,Post-Workout Salmon Eggs Quark Plate,M2B,Post-Workout Salmon Eggs Quark Plate,berries_frozen,Beeren TK,fruit,100,g,43,1.0,8.0,0.5,4.0,,,,false,,,,
+day_meal_total,1800_kcal_cut_plan_v1,2,Samstag,rest_or_optional,20:45,M2B,Post-Workout Salmon Eggs Quark Plate,M2B,Post-Workout Salmon Eggs Quark Plate,,,,,,883,95.3,23.0,43.8,9.5,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,2,Samstag,rest_or_optional,22:15,SN1,Optional Protein Snack,SN1,Optional Protein Snack,whey,Proteinshake,protein,30,g,120,24.0,3.0,2.0,0,,,,true,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,2,Samstag,rest_or_optional,22:15,SN1,Optional Protein Snack,SN1,Optional Protein Snack,almonds,Mandeln,fat,15,g,87,3.2,1.5,7.7,1.8,,,,true,,,,
+day_meal_total,1800_kcal_cut_plan_v1,2,Samstag,rest_or_optional,22:15,SN1,Optional Protein Snack,SN1,Optional Protein Snack,,,,,,207,27.2,4.5,9.7,1.8,,,,true,,,,
+day_total_mandatory,1800_kcal_cut_plan_v1,2,Samstag,rest_or_optional,,,,,,,,,,,1499,155.8,86.6,55.7,16.2,,,,,,,,Summe ohne optionalen Snack
+day_total_with_optional_snack,1800_kcal_cut_plan_v1,2,Samstag,rest_or_optional,,,,,,,,,,,1706,183.0,91.1,65.4,18.0,,,,,,,,Summe mit optionalem Snack
+daily_schedule,1800_kcal_cut_plan_v1,2,Sonntag,rest,09:00-17:00,,,,,,,,,,,,,,,,,,,,,,Arbeit
+daily_schedule,1800_kcal_cut_plan_v1,2,Sonntag,rest,16:30,M1B,Pre-Workout Turkey Potato Bowl,,,,,,,,,,,,,,,,,,,,Meal 1 / Pre-Workout oder erste Hauptmahlzeit
+daily_schedule,1800_kcal_cut_plan_v1,2,Sonntag,rest,18:30,,,,,,,,,,,,,,,,,,,Meal Prep + Spaziergang,20,10000,Training oder Aktivität
+daily_schedule,1800_kcal_cut_plan_v1,2,Sonntag,rest,20:45,M2B,Post-Workout Salmon Eggs Quark Plate,,,,,,,,,,,,,,,,,,,,Meal 2 / Post-Workout oder Abendessen
+daily_schedule,1800_kcal_cut_plan_v1,2,Sonntag,rest,22:15,SN1,Optional Protein Snack,,,,,,,,,,,,,,,,true,,,,"Nur wenn Hunger, Protein fehlt oder Kalorien noch offen sind"
+day_meal_ingredient,1800_kcal_cut_plan_v1,2,Sonntag,rest,16:30,M1B,Pre-Workout Turkey Potato Bowl,M1B,Pre-Workout Turkey Potato Bowl,turkey_breast_raw,Putenbrust,protein,220,g,237,50.6,0,2.2,0,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,2,Sonntag,rest,16:30,M1B,Pre-Workout Turkey Potato Bowl,M1B,Pre-Workout Turkey Potato Bowl,potato_boiled,Kartoffeln gekocht,carb,300,g,231,5.7,50.1,0.3,5.4,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,2,Sonntag,rest,16:30,M1B,Pre-Workout Turkey Potato Bowl,M1B,Pre-Workout Turkey Potato Bowl,zucchini,Zucchini,vegetable,250,g,42,3.0,7.8,0.8,2.5,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,2,Sonntag,rest,16:30,M1B,Pre-Workout Turkey Potato Bowl,M1B,Pre-Workout Turkey Potato Bowl,olive_oil,Olivenöl,fat,6,g,54,0,0,6,0,,,,false,,,,
+day_meal_total,1800_kcal_cut_plan_v1,2,Sonntag,rest,16:30,M1B,Pre-Workout Turkey Potato Bowl,M1B,Pre-Workout Turkey Potato Bowl,,,,,,564,59.3,57.9,9.3,7.9,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,2,Sonntag,rest,20:45,M2B,Post-Workout Salmon Eggs Quark Plate,M2B,Post-Workout Salmon Eggs Quark Plate,salmon_raw,Lachs,protein,220,g,458,44.0,0,30.8,0,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,2,Sonntag,rest,20:45,M2B,Post-Workout Salmon Eggs Quark Plate,M2B,Post-Workout Salmon Eggs Quark Plate,eggs,Eier,protein,2,pcs,156,13.0,1.2,11.0,0,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,2,Sonntag,rest,20:45,M2B,Post-Workout Salmon Eggs Quark Plate,M2B,Post-Workout Salmon Eggs Quark Plate,spinach,Spinat,vegetable,250,g,58,7.3,3.8,1.0,5.5,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,2,Sonntag,rest,20:45,M2B,Post-Workout Salmon Eggs Quark Plate,M2B,Post-Workout Salmon Eggs Quark Plate,quark_lowfat,Magerquark,protein,250,g,168,30.0,10.0,0.5,0,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,2,Sonntag,rest,20:45,M2B,Post-Workout Salmon Eggs Quark Plate,M2B,Post-Workout Salmon Eggs Quark Plate,berries_frozen,Beeren TK,fruit,100,g,43,1.0,8.0,0.5,4.0,,,,false,,,,
+day_meal_total,1800_kcal_cut_plan_v1,2,Sonntag,rest,20:45,M2B,Post-Workout Salmon Eggs Quark Plate,M2B,Post-Workout Salmon Eggs Quark Plate,,,,,,883,95.3,23.0,43.8,9.5,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,2,Sonntag,rest,22:15,SN1,Optional Protein Snack,SN1,Optional Protein Snack,whey,Proteinshake,protein,30,g,120,24.0,3.0,2.0,0,,,,true,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,2,Sonntag,rest,22:15,SN1,Optional Protein Snack,SN1,Optional Protein Snack,almonds,Mandeln,fat,15,g,87,3.2,1.5,7.7,1.8,,,,true,,,,
+day_meal_total,1800_kcal_cut_plan_v1,2,Sonntag,rest,22:15,SN1,Optional Protein Snack,SN1,Optional Protein Snack,,,,,,207,27.2,4.5,9.7,1.8,,,,true,,,,
+day_total_mandatory,1800_kcal_cut_plan_v1,2,Sonntag,rest,,,,,,,,,,,1447,154.6,80.9,53.1,17.4,,,,,,,,Summe ohne optionalen Snack
+day_total_with_optional_snack,1800_kcal_cut_plan_v1,2,Sonntag,rest,,,,,,,,,,,1654,181.8,85.4,62.8,19.2,,,,,,,,Summe mit optionalem Snack
+daily_schedule,1800_kcal_cut_plan_v1,3,Montag,training,09:00-17:00,,,,,,,,,,,,,,,,,,,,,,Arbeit
+daily_schedule,1800_kcal_cut_plan_v1,3,Montag,training,16:30,M1A,Pre-Workout Chicken Rice Bowl,,,,,,,,,,,,,,,,,,,,Meal 1 / Pre-Workout oder erste Hauptmahlzeit
+daily_schedule,1800_kcal_cut_plan_v1,3,Montag,training,18:30,,,,,,,,,,,,,,,,,,,Glutes & Beine,70,9000,Training oder Aktivität
+daily_schedule,1800_kcal_cut_plan_v1,3,Montag,training,20:45,M2A,Post-Workout Beef Eggs Skyr Bowl,,,,,,,,,,,,,,,,,,,,Meal 2 / Post-Workout oder Abendessen
+daily_schedule,1800_kcal_cut_plan_v1,3,Montag,training,22:15,SN1,Optional Protein Snack,,,,,,,,,,,,,,,,true,,,,"Nur wenn Hunger, Protein fehlt oder Kalorien noch offen sind"
+day_meal_ingredient,1800_kcal_cut_plan_v1,3,Montag,training,16:30,M1A,Pre-Workout Chicken Rice Bowl,M1A,Pre-Workout Chicken Rice Bowl,chicken_breast_raw,Hähnchenbrust,protein,220,g,242,50.6,0,2.6,0,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,3,Montag,training,16:30,M1A,Pre-Workout Chicken Rice Bowl,M1A,Pre-Workout Chicken Rice Bowl,rice_cooked,Reis gekocht,carb,180,g,234,4.3,50.4,0.5,0.7,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,3,Montag,training,16:30,M1A,Pre-Workout Chicken Rice Bowl,M1A,Pre-Workout Chicken Rice Bowl,broccoli,Brokkoli,vegetable,200,g,68,5.6,13.2,0.8,6.0,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,3,Montag,training,16:30,M1A,Pre-Workout Chicken Rice Bowl,M1A,Pre-Workout Chicken Rice Bowl,olive_oil,Olivenöl,fat,8,g,72,0,0,8,0,,,,false,,,,
+day_meal_total,1800_kcal_cut_plan_v1,3,Montag,training,16:30,M1A,Pre-Workout Chicken Rice Bowl,M1A,Pre-Workout Chicken Rice Bowl,,,,,,616,60.5,63.6,11.9,6.7,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,3,Montag,training,20:45,M2A,Post-Workout Beef Eggs Skyr Bowl,M2A,Post-Workout Beef Eggs Skyr Bowl,lean_ground_beef_raw,Mageres Hackfleisch,protein,250,g,338,52.5,0,12.5,0,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,3,Montag,training,20:45,M2A,Post-Workout Beef Eggs Skyr Bowl,M2A,Post-Workout Beef Eggs Skyr Bowl,eggs,Eier,protein,2,pcs,156,13.0,1.2,11.0,0,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,3,Montag,training,20:45,M2A,Post-Workout Beef Eggs Skyr Bowl,M2A,Post-Workout Beef Eggs Skyr Bowl,bell_pepper,Paprika,vegetable,200,g,62,2.0,12.0,0.6,4.2,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,3,Montag,training,20:45,M2A,Post-Workout Beef Eggs Skyr Bowl,M2A,Post-Workout Beef Eggs Skyr Bowl,skyr,Skyr,protein,300,g,189,33.0,12.0,0.6,0,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,3,Montag,training,20:45,M2A,Post-Workout Beef Eggs Skyr Bowl,M2A,Post-Workout Beef Eggs Skyr Bowl,berries_frozen,Beeren TK,fruit,100,g,43,1.0,8.0,0.5,4.0,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,3,Montag,training,20:45,M2A,Post-Workout Beef Eggs Skyr Bowl,M2A,Post-Workout Beef Eggs Skyr Bowl,olive_oil,Olivenöl,fat,10,g,90,0,0,10,0,,,,false,,,,
+day_meal_total,1800_kcal_cut_plan_v1,3,Montag,training,20:45,M2A,Post-Workout Beef Eggs Skyr Bowl,M2A,Post-Workout Beef Eggs Skyr Bowl,,,,,,878,101.5,33.2,35.2,8.2,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,3,Montag,training,22:15,SN1,Optional Protein Snack,SN1,Optional Protein Snack,whey,Proteinshake,protein,30,g,120,24.0,3.0,2.0,0,,,,true,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,3,Montag,training,22:15,SN1,Optional Protein Snack,SN1,Optional Protein Snack,almonds,Mandeln,fat,15,g,87,3.2,1.5,7.7,1.8,,,,true,,,,
+day_meal_total,1800_kcal_cut_plan_v1,3,Montag,training,22:15,SN1,Optional Protein Snack,SN1,Optional Protein Snack,,,,,,207,27.2,4.5,9.7,1.8,,,,true,,,,
+day_total_mandatory,1800_kcal_cut_plan_v1,3,Montag,training,,,,,,,,,,,1494,162.0,96.8,47.1,14.9,,,,,,,,Summe ohne optionalen Snack
+day_total_with_optional_snack,1800_kcal_cut_plan_v1,3,Montag,training,,,,,,,,,,,1701,189.2,101.3,56.8,16.7,,,,,,,,Summe mit optionalem Snack
+daily_schedule,1800_kcal_cut_plan_v1,3,Dienstag,training,09:00-17:00,,,,,,,,,,,,,,,,,,,,,,Arbeit
+daily_schedule,1800_kcal_cut_plan_v1,3,Dienstag,training,16:30,M1B,Pre-Workout Turkey Potato Bowl,,,,,,,,,,,,,,,,,,,,Meal 1 / Pre-Workout oder erste Hauptmahlzeit
+daily_schedule,1800_kcal_cut_plan_v1,3,Dienstag,training,18:30,,,,,,,,,,,,,,,,,,,Oberkörper leicht,60,9000,Training oder Aktivität
+daily_schedule,1800_kcal_cut_plan_v1,3,Dienstag,training,20:45,M2A,Post-Workout Beef Eggs Skyr Bowl,,,,,,,,,,,,,,,,,,,,Meal 2 / Post-Workout oder Abendessen
+daily_schedule,1800_kcal_cut_plan_v1,3,Dienstag,training,22:15,SN1,Optional Protein Snack,,,,,,,,,,,,,,,,true,,,,"Nur wenn Hunger, Protein fehlt oder Kalorien noch offen sind"
+day_meal_ingredient,1800_kcal_cut_plan_v1,3,Dienstag,training,16:30,M1B,Pre-Workout Turkey Potato Bowl,M1B,Pre-Workout Turkey Potato Bowl,turkey_breast_raw,Putenbrust,protein,220,g,237,50.6,0,2.2,0,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,3,Dienstag,training,16:30,M1B,Pre-Workout Turkey Potato Bowl,M1B,Pre-Workout Turkey Potato Bowl,potato_boiled,Kartoffeln gekocht,carb,300,g,231,5.7,50.1,0.3,5.4,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,3,Dienstag,training,16:30,M1B,Pre-Workout Turkey Potato Bowl,M1B,Pre-Workout Turkey Potato Bowl,zucchini,Zucchini,vegetable,250,g,42,3.0,7.8,0.8,2.5,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,3,Dienstag,training,16:30,M1B,Pre-Workout Turkey Potato Bowl,M1B,Pre-Workout Turkey Potato Bowl,olive_oil,Olivenöl,fat,6,g,54,0,0,6,0,,,,false,,,,
+day_meal_total,1800_kcal_cut_plan_v1,3,Dienstag,training,16:30,M1B,Pre-Workout Turkey Potato Bowl,M1B,Pre-Workout Turkey Potato Bowl,,,,,,564,59.3,57.9,9.3,7.9,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,3,Dienstag,training,20:45,M2A,Post-Workout Beef Eggs Skyr Bowl,M2A,Post-Workout Beef Eggs Skyr Bowl,lean_ground_beef_raw,Mageres Hackfleisch,protein,250,g,338,52.5,0,12.5,0,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,3,Dienstag,training,20:45,M2A,Post-Workout Beef Eggs Skyr Bowl,M2A,Post-Workout Beef Eggs Skyr Bowl,eggs,Eier,protein,2,pcs,156,13.0,1.2,11.0,0,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,3,Dienstag,training,20:45,M2A,Post-Workout Beef Eggs Skyr Bowl,M2A,Post-Workout Beef Eggs Skyr Bowl,bell_pepper,Paprika,vegetable,200,g,62,2.0,12.0,0.6,4.2,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,3,Dienstag,training,20:45,M2A,Post-Workout Beef Eggs Skyr Bowl,M2A,Post-Workout Beef Eggs Skyr Bowl,skyr,Skyr,protein,300,g,189,33.0,12.0,0.6,0,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,3,Dienstag,training,20:45,M2A,Post-Workout Beef Eggs Skyr Bowl,M2A,Post-Workout Beef Eggs Skyr Bowl,berries_frozen,Beeren TK,fruit,100,g,43,1.0,8.0,0.5,4.0,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,3,Dienstag,training,20:45,M2A,Post-Workout Beef Eggs Skyr Bowl,M2A,Post-Workout Beef Eggs Skyr Bowl,olive_oil,Olivenöl,fat,10,g,90,0,0,10,0,,,,false,,,,
+day_meal_total,1800_kcal_cut_plan_v1,3,Dienstag,training,20:45,M2A,Post-Workout Beef Eggs Skyr Bowl,M2A,Post-Workout Beef Eggs Skyr Bowl,,,,,,878,101.5,33.2,35.2,8.2,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,3,Dienstag,training,22:15,SN1,Optional Protein Snack,SN1,Optional Protein Snack,whey,Proteinshake,protein,30,g,120,24.0,3.0,2.0,0,,,,true,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,3,Dienstag,training,22:15,SN1,Optional Protein Snack,SN1,Optional Protein Snack,almonds,Mandeln,fat,15,g,87,3.2,1.5,7.7,1.8,,,,true,,,,
+day_meal_total,1800_kcal_cut_plan_v1,3,Dienstag,training,22:15,SN1,Optional Protein Snack,SN1,Optional Protein Snack,,,,,,207,27.2,4.5,9.7,1.8,,,,true,,,,
+day_total_mandatory,1800_kcal_cut_plan_v1,3,Dienstag,training,,,,,,,,,,,1442,160.8,91.1,44.5,16.1,,,,,,,,Summe ohne optionalen Snack
+day_total_with_optional_snack,1800_kcal_cut_plan_v1,3,Dienstag,training,,,,,,,,,,,1649,188.0,95.6,54.2,17.9,,,,,,,,Summe mit optionalem Snack
+daily_schedule,1800_kcal_cut_plan_v1,3,Mittwoch,rest,09:00-17:00,,,,,,,,,,,,,,,,,,,,,,Arbeit
+daily_schedule,1800_kcal_cut_plan_v1,3,Mittwoch,rest,16:30,M1B,Pre-Workout Turkey Potato Bowl,,,,,,,,,,,,,,,,,,,,Meal 1 / Pre-Workout oder erste Hauptmahlzeit
+daily_schedule,1800_kcal_cut_plan_v1,3,Mittwoch,rest,18:30,,,,,,,,,,,,,,,,,,,Schritte + Mobility,25,10000,Training oder Aktivität
+daily_schedule,1800_kcal_cut_plan_v1,3,Mittwoch,rest,20:45,M2B,Post-Workout Salmon Eggs Quark Plate,,,,,,,,,,,,,,,,,,,,Meal 2 / Post-Workout oder Abendessen
+daily_schedule,1800_kcal_cut_plan_v1,3,Mittwoch,rest,22:15,SN1,Optional Protein Snack,,,,,,,,,,,,,,,,true,,,,"Nur wenn Hunger, Protein fehlt oder Kalorien noch offen sind"
+day_meal_ingredient,1800_kcal_cut_plan_v1,3,Mittwoch,rest,16:30,M1B,Pre-Workout Turkey Potato Bowl,M1B,Pre-Workout Turkey Potato Bowl,turkey_breast_raw,Putenbrust,protein,220,g,237,50.6,0,2.2,0,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,3,Mittwoch,rest,16:30,M1B,Pre-Workout Turkey Potato Bowl,M1B,Pre-Workout Turkey Potato Bowl,potato_boiled,Kartoffeln gekocht,carb,300,g,231,5.7,50.1,0.3,5.4,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,3,Mittwoch,rest,16:30,M1B,Pre-Workout Turkey Potato Bowl,M1B,Pre-Workout Turkey Potato Bowl,zucchini,Zucchini,vegetable,250,g,42,3.0,7.8,0.8,2.5,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,3,Mittwoch,rest,16:30,M1B,Pre-Workout Turkey Potato Bowl,M1B,Pre-Workout Turkey Potato Bowl,olive_oil,Olivenöl,fat,6,g,54,0,0,6,0,,,,false,,,,
+day_meal_total,1800_kcal_cut_plan_v1,3,Mittwoch,rest,16:30,M1B,Pre-Workout Turkey Potato Bowl,M1B,Pre-Workout Turkey Potato Bowl,,,,,,564,59.3,57.9,9.3,7.9,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,3,Mittwoch,rest,20:45,M2B,Post-Workout Salmon Eggs Quark Plate,M2B,Post-Workout Salmon Eggs Quark Plate,salmon_raw,Lachs,protein,220,g,458,44.0,0,30.8,0,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,3,Mittwoch,rest,20:45,M2B,Post-Workout Salmon Eggs Quark Plate,M2B,Post-Workout Salmon Eggs Quark Plate,eggs,Eier,protein,2,pcs,156,13.0,1.2,11.0,0,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,3,Mittwoch,rest,20:45,M2B,Post-Workout Salmon Eggs Quark Plate,M2B,Post-Workout Salmon Eggs Quark Plate,spinach,Spinat,vegetable,250,g,58,7.3,3.8,1.0,5.5,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,3,Mittwoch,rest,20:45,M2B,Post-Workout Salmon Eggs Quark Plate,M2B,Post-Workout Salmon Eggs Quark Plate,quark_lowfat,Magerquark,protein,250,g,168,30.0,10.0,0.5,0,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,3,Mittwoch,rest,20:45,M2B,Post-Workout Salmon Eggs Quark Plate,M2B,Post-Workout Salmon Eggs Quark Plate,berries_frozen,Beeren TK,fruit,100,g,43,1.0,8.0,0.5,4.0,,,,false,,,,
+day_meal_total,1800_kcal_cut_plan_v1,3,Mittwoch,rest,20:45,M2B,Post-Workout Salmon Eggs Quark Plate,M2B,Post-Workout Salmon Eggs Quark Plate,,,,,,883,95.3,23.0,43.8,9.5,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,3,Mittwoch,rest,22:15,SN1,Optional Protein Snack,SN1,Optional Protein Snack,whey,Proteinshake,protein,30,g,120,24.0,3.0,2.0,0,,,,true,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,3,Mittwoch,rest,22:15,SN1,Optional Protein Snack,SN1,Optional Protein Snack,almonds,Mandeln,fat,15,g,87,3.2,1.5,7.7,1.8,,,,true,,,,
+day_meal_total,1800_kcal_cut_plan_v1,3,Mittwoch,rest,22:15,SN1,Optional Protein Snack,SN1,Optional Protein Snack,,,,,,207,27.2,4.5,9.7,1.8,,,,true,,,,
+day_total_mandatory,1800_kcal_cut_plan_v1,3,Mittwoch,rest,,,,,,,,,,,1447,154.6,80.9,53.1,17.4,,,,,,,,Summe ohne optionalen Snack
+day_total_with_optional_snack,1800_kcal_cut_plan_v1,3,Mittwoch,rest,,,,,,,,,,,1654,181.8,85.4,62.8,19.2,,,,,,,,Summe mit optionalem Snack
+daily_schedule,1800_kcal_cut_plan_v1,3,Donnerstag,training,09:00-17:00,,,,,,,,,,,,,,,,,,,,,,Arbeit
+daily_schedule,1800_kcal_cut_plan_v1,3,Donnerstag,training,16:30,M1A,Pre-Workout Chicken Rice Bowl,,,,,,,,,,,,,,,,,,,,Meal 1 / Pre-Workout oder erste Hauptmahlzeit
+daily_schedule,1800_kcal_cut_plan_v1,3,Donnerstag,training,18:30,,,,,,,,,,,,,,,,,,,Glutes Fokus,70,9000,Training oder Aktivität
+daily_schedule,1800_kcal_cut_plan_v1,3,Donnerstag,training,20:45,M2A,Post-Workout Beef Eggs Skyr Bowl,,,,,,,,,,,,,,,,,,,,Meal 2 / Post-Workout oder Abendessen
+daily_schedule,1800_kcal_cut_plan_v1,3,Donnerstag,training,22:15,SN1,Optional Protein Snack,,,,,,,,,,,,,,,,true,,,,"Nur wenn Hunger, Protein fehlt oder Kalorien noch offen sind"
+day_meal_ingredient,1800_kcal_cut_plan_v1,3,Donnerstag,training,16:30,M1A,Pre-Workout Chicken Rice Bowl,M1A,Pre-Workout Chicken Rice Bowl,chicken_breast_raw,Hähnchenbrust,protein,220,g,242,50.6,0,2.6,0,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,3,Donnerstag,training,16:30,M1A,Pre-Workout Chicken Rice Bowl,M1A,Pre-Workout Chicken Rice Bowl,rice_cooked,Reis gekocht,carb,180,g,234,4.3,50.4,0.5,0.7,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,3,Donnerstag,training,16:30,M1A,Pre-Workout Chicken Rice Bowl,M1A,Pre-Workout Chicken Rice Bowl,broccoli,Brokkoli,vegetable,200,g,68,5.6,13.2,0.8,6.0,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,3,Donnerstag,training,16:30,M1A,Pre-Workout Chicken Rice Bowl,M1A,Pre-Workout Chicken Rice Bowl,olive_oil,Olivenöl,fat,8,g,72,0,0,8,0,,,,false,,,,
+day_meal_total,1800_kcal_cut_plan_v1,3,Donnerstag,training,16:30,M1A,Pre-Workout Chicken Rice Bowl,M1A,Pre-Workout Chicken Rice Bowl,,,,,,616,60.5,63.6,11.9,6.7,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,3,Donnerstag,training,20:45,M2A,Post-Workout Beef Eggs Skyr Bowl,M2A,Post-Workout Beef Eggs Skyr Bowl,lean_ground_beef_raw,Mageres Hackfleisch,protein,250,g,338,52.5,0,12.5,0,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,3,Donnerstag,training,20:45,M2A,Post-Workout Beef Eggs Skyr Bowl,M2A,Post-Workout Beef Eggs Skyr Bowl,eggs,Eier,protein,2,pcs,156,13.0,1.2,11.0,0,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,3,Donnerstag,training,20:45,M2A,Post-Workout Beef Eggs Skyr Bowl,M2A,Post-Workout Beef Eggs Skyr Bowl,bell_pepper,Paprika,vegetable,200,g,62,2.0,12.0,0.6,4.2,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,3,Donnerstag,training,20:45,M2A,Post-Workout Beef Eggs Skyr Bowl,M2A,Post-Workout Beef Eggs Skyr Bowl,skyr,Skyr,protein,300,g,189,33.0,12.0,0.6,0,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,3,Donnerstag,training,20:45,M2A,Post-Workout Beef Eggs Skyr Bowl,M2A,Post-Workout Beef Eggs Skyr Bowl,berries_frozen,Beeren TK,fruit,100,g,43,1.0,8.0,0.5,4.0,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,3,Donnerstag,training,20:45,M2A,Post-Workout Beef Eggs Skyr Bowl,M2A,Post-Workout Beef Eggs Skyr Bowl,olive_oil,Olivenöl,fat,10,g,90,0,0,10,0,,,,false,,,,
+day_meal_total,1800_kcal_cut_plan_v1,3,Donnerstag,training,20:45,M2A,Post-Workout Beef Eggs Skyr Bowl,M2A,Post-Workout Beef Eggs Skyr Bowl,,,,,,878,101.5,33.2,35.2,8.2,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,3,Donnerstag,training,22:15,SN1,Optional Protein Snack,SN1,Optional Protein Snack,whey,Proteinshake,protein,30,g,120,24.0,3.0,2.0,0,,,,true,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,3,Donnerstag,training,22:15,SN1,Optional Protein Snack,SN1,Optional Protein Snack,almonds,Mandeln,fat,15,g,87,3.2,1.5,7.7,1.8,,,,true,,,,
+day_meal_total,1800_kcal_cut_plan_v1,3,Donnerstag,training,22:15,SN1,Optional Protein Snack,SN1,Optional Protein Snack,,,,,,207,27.2,4.5,9.7,1.8,,,,true,,,,
+day_total_mandatory,1800_kcal_cut_plan_v1,3,Donnerstag,training,,,,,,,,,,,1494,162.0,96.8,47.1,14.9,,,,,,,,Summe ohne optionalen Snack
+day_total_with_optional_snack,1800_kcal_cut_plan_v1,3,Donnerstag,training,,,,,,,,,,,1701,189.2,101.3,56.8,16.7,,,,,,,,Summe mit optionalem Snack
+daily_schedule,1800_kcal_cut_plan_v1,3,Freitag,training,09:00-17:00,,,,,,,,,,,,,,,,,,,,,,Arbeit
+daily_schedule,1800_kcal_cut_plan_v1,3,Freitag,training,16:30,M1B,Pre-Workout Turkey Potato Bowl,,,,,,,,,,,,,,,,,,,,Meal 1 / Pre-Workout oder erste Hauptmahlzeit
+daily_schedule,1800_kcal_cut_plan_v1,3,Freitag,training,18:30,,,,,,,,,,,,,,,,,,,Core + lockeres Cardio,50,10000,Training oder Aktivität
+daily_schedule,1800_kcal_cut_plan_v1,3,Freitag,training,20:45,M2A,Post-Workout Beef Eggs Skyr Bowl,,,,,,,,,,,,,,,,,,,,Meal 2 / Post-Workout oder Abendessen
+daily_schedule,1800_kcal_cut_plan_v1,3,Freitag,training,22:15,SN1,Optional Protein Snack,,,,,,,,,,,,,,,,true,,,,"Nur wenn Hunger, Protein fehlt oder Kalorien noch offen sind"
+day_meal_ingredient,1800_kcal_cut_plan_v1,3,Freitag,training,16:30,M1B,Pre-Workout Turkey Potato Bowl,M1B,Pre-Workout Turkey Potato Bowl,turkey_breast_raw,Putenbrust,protein,220,g,237,50.6,0,2.2,0,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,3,Freitag,training,16:30,M1B,Pre-Workout Turkey Potato Bowl,M1B,Pre-Workout Turkey Potato Bowl,potato_boiled,Kartoffeln gekocht,carb,300,g,231,5.7,50.1,0.3,5.4,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,3,Freitag,training,16:30,M1B,Pre-Workout Turkey Potato Bowl,M1B,Pre-Workout Turkey Potato Bowl,zucchini,Zucchini,vegetable,250,g,42,3.0,7.8,0.8,2.5,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,3,Freitag,training,16:30,M1B,Pre-Workout Turkey Potato Bowl,M1B,Pre-Workout Turkey Potato Bowl,olive_oil,Olivenöl,fat,6,g,54,0,0,6,0,,,,false,,,,
+day_meal_total,1800_kcal_cut_plan_v1,3,Freitag,training,16:30,M1B,Pre-Workout Turkey Potato Bowl,M1B,Pre-Workout Turkey Potato Bowl,,,,,,564,59.3,57.9,9.3,7.9,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,3,Freitag,training,20:45,M2A,Post-Workout Beef Eggs Skyr Bowl,M2A,Post-Workout Beef Eggs Skyr Bowl,lean_ground_beef_raw,Mageres Hackfleisch,protein,250,g,338,52.5,0,12.5,0,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,3,Freitag,training,20:45,M2A,Post-Workout Beef Eggs Skyr Bowl,M2A,Post-Workout Beef Eggs Skyr Bowl,eggs,Eier,protein,2,pcs,156,13.0,1.2,11.0,0,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,3,Freitag,training,20:45,M2A,Post-Workout Beef Eggs Skyr Bowl,M2A,Post-Workout Beef Eggs Skyr Bowl,bell_pepper,Paprika,vegetable,200,g,62,2.0,12.0,0.6,4.2,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,3,Freitag,training,20:45,M2A,Post-Workout Beef Eggs Skyr Bowl,M2A,Post-Workout Beef Eggs Skyr Bowl,skyr,Skyr,protein,300,g,189,33.0,12.0,0.6,0,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,3,Freitag,training,20:45,M2A,Post-Workout Beef Eggs Skyr Bowl,M2A,Post-Workout Beef Eggs Skyr Bowl,berries_frozen,Beeren TK,fruit,100,g,43,1.0,8.0,0.5,4.0,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,3,Freitag,training,20:45,M2A,Post-Workout Beef Eggs Skyr Bowl,M2A,Post-Workout Beef Eggs Skyr Bowl,olive_oil,Olivenöl,fat,10,g,90,0,0,10,0,,,,false,,,,
+day_meal_total,1800_kcal_cut_plan_v1,3,Freitag,training,20:45,M2A,Post-Workout Beef Eggs Skyr Bowl,M2A,Post-Workout Beef Eggs Skyr Bowl,,,,,,878,101.5,33.2,35.2,8.2,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,3,Freitag,training,22:15,SN1,Optional Protein Snack,SN1,Optional Protein Snack,whey,Proteinshake,protein,30,g,120,24.0,3.0,2.0,0,,,,true,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,3,Freitag,training,22:15,SN1,Optional Protein Snack,SN1,Optional Protein Snack,almonds,Mandeln,fat,15,g,87,3.2,1.5,7.7,1.8,,,,true,,,,
+day_meal_total,1800_kcal_cut_plan_v1,3,Freitag,training,22:15,SN1,Optional Protein Snack,SN1,Optional Protein Snack,,,,,,207,27.2,4.5,9.7,1.8,,,,true,,,,
+day_total_mandatory,1800_kcal_cut_plan_v1,3,Freitag,training,,,,,,,,,,,1442,160.8,91.1,44.5,16.1,,,,,,,,Summe ohne optionalen Snack
+day_total_with_optional_snack,1800_kcal_cut_plan_v1,3,Freitag,training,,,,,,,,,,,1649,188.0,95.6,54.2,17.9,,,,,,,,Summe mit optionalem Snack
+daily_schedule,1800_kcal_cut_plan_v1,3,Samstag,rest_or_optional,09:00-17:00,,,,,,,,,,,,,,,,,,,,,,Arbeit
+daily_schedule,1800_kcal_cut_plan_v1,3,Samstag,rest_or_optional,16:30,M1A,Pre-Workout Chicken Rice Bowl,,,,,,,,,,,,,,,,,,,,Meal 1 / Pre-Workout oder erste Hauptmahlzeit
+daily_schedule,1800_kcal_cut_plan_v1,3,Samstag,rest_or_optional,18:30,,,,,,,,,,,,,,,,,,,Aktiv erholen oder optional Pump,30,12000,Training oder Aktivität
+daily_schedule,1800_kcal_cut_plan_v1,3,Samstag,rest_or_optional,20:45,M2B,Post-Workout Salmon Eggs Quark Plate,,,,,,,,,,,,,,,,,,,,Meal 2 / Post-Workout oder Abendessen
+daily_schedule,1800_kcal_cut_plan_v1,3,Samstag,rest_or_optional,22:15,SN1,Optional Protein Snack,,,,,,,,,,,,,,,,true,,,,"Nur wenn Hunger, Protein fehlt oder Kalorien noch offen sind"
+day_meal_ingredient,1800_kcal_cut_plan_v1,3,Samstag,rest_or_optional,16:30,M1A,Pre-Workout Chicken Rice Bowl,M1A,Pre-Workout Chicken Rice Bowl,chicken_breast_raw,Hähnchenbrust,protein,220,g,242,50.6,0,2.6,0,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,3,Samstag,rest_or_optional,16:30,M1A,Pre-Workout Chicken Rice Bowl,M1A,Pre-Workout Chicken Rice Bowl,rice_cooked,Reis gekocht,carb,180,g,234,4.3,50.4,0.5,0.7,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,3,Samstag,rest_or_optional,16:30,M1A,Pre-Workout Chicken Rice Bowl,M1A,Pre-Workout Chicken Rice Bowl,broccoli,Brokkoli,vegetable,200,g,68,5.6,13.2,0.8,6.0,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,3,Samstag,rest_or_optional,16:30,M1A,Pre-Workout Chicken Rice Bowl,M1A,Pre-Workout Chicken Rice Bowl,olive_oil,Olivenöl,fat,8,g,72,0,0,8,0,,,,false,,,,
+day_meal_total,1800_kcal_cut_plan_v1,3,Samstag,rest_or_optional,16:30,M1A,Pre-Workout Chicken Rice Bowl,M1A,Pre-Workout Chicken Rice Bowl,,,,,,616,60.5,63.6,11.9,6.7,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,3,Samstag,rest_or_optional,20:45,M2B,Post-Workout Salmon Eggs Quark Plate,M2B,Post-Workout Salmon Eggs Quark Plate,salmon_raw,Lachs,protein,220,g,458,44.0,0,30.8,0,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,3,Samstag,rest_or_optional,20:45,M2B,Post-Workout Salmon Eggs Quark Plate,M2B,Post-Workout Salmon Eggs Quark Plate,eggs,Eier,protein,2,pcs,156,13.0,1.2,11.0,0,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,3,Samstag,rest_or_optional,20:45,M2B,Post-Workout Salmon Eggs Quark Plate,M2B,Post-Workout Salmon Eggs Quark Plate,spinach,Spinat,vegetable,250,g,58,7.3,3.8,1.0,5.5,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,3,Samstag,rest_or_optional,20:45,M2B,Post-Workout Salmon Eggs Quark Plate,M2B,Post-Workout Salmon Eggs Quark Plate,quark_lowfat,Magerquark,protein,250,g,168,30.0,10.0,0.5,0,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,3,Samstag,rest_or_optional,20:45,M2B,Post-Workout Salmon Eggs Quark Plate,M2B,Post-Workout Salmon Eggs Quark Plate,berries_frozen,Beeren TK,fruit,100,g,43,1.0,8.0,0.5,4.0,,,,false,,,,
+day_meal_total,1800_kcal_cut_plan_v1,3,Samstag,rest_or_optional,20:45,M2B,Post-Workout Salmon Eggs Quark Plate,M2B,Post-Workout Salmon Eggs Quark Plate,,,,,,883,95.3,23.0,43.8,9.5,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,3,Samstag,rest_or_optional,22:15,SN1,Optional Protein Snack,SN1,Optional Protein Snack,whey,Proteinshake,protein,30,g,120,24.0,3.0,2.0,0,,,,true,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,3,Samstag,rest_or_optional,22:15,SN1,Optional Protein Snack,SN1,Optional Protein Snack,almonds,Mandeln,fat,15,g,87,3.2,1.5,7.7,1.8,,,,true,,,,
+day_meal_total,1800_kcal_cut_plan_v1,3,Samstag,rest_or_optional,22:15,SN1,Optional Protein Snack,SN1,Optional Protein Snack,,,,,,207,27.2,4.5,9.7,1.8,,,,true,,,,
+day_total_mandatory,1800_kcal_cut_plan_v1,3,Samstag,rest_or_optional,,,,,,,,,,,1499,155.8,86.6,55.7,16.2,,,,,,,,Summe ohne optionalen Snack
+day_total_with_optional_snack,1800_kcal_cut_plan_v1,3,Samstag,rest_or_optional,,,,,,,,,,,1706,183.0,91.1,65.4,18.0,,,,,,,,Summe mit optionalem Snack
+daily_schedule,1800_kcal_cut_plan_v1,3,Sonntag,rest,09:00-17:00,,,,,,,,,,,,,,,,,,,,,,Arbeit
+daily_schedule,1800_kcal_cut_plan_v1,3,Sonntag,rest,16:30,M1B,Pre-Workout Turkey Potato Bowl,,,,,,,,,,,,,,,,,,,,Meal 1 / Pre-Workout oder erste Hauptmahlzeit
+daily_schedule,1800_kcal_cut_plan_v1,3,Sonntag,rest,18:30,,,,,,,,,,,,,,,,,,,Meal Prep + Spaziergang,20,10000,Training oder Aktivität
+daily_schedule,1800_kcal_cut_plan_v1,3,Sonntag,rest,20:45,M2B,Post-Workout Salmon Eggs Quark Plate,,,,,,,,,,,,,,,,,,,,Meal 2 / Post-Workout oder Abendessen
+daily_schedule,1800_kcal_cut_plan_v1,3,Sonntag,rest,22:15,SN1,Optional Protein Snack,,,,,,,,,,,,,,,,true,,,,"Nur wenn Hunger, Protein fehlt oder Kalorien noch offen sind"
+day_meal_ingredient,1800_kcal_cut_plan_v1,3,Sonntag,rest,16:30,M1B,Pre-Workout Turkey Potato Bowl,M1B,Pre-Workout Turkey Potato Bowl,turkey_breast_raw,Putenbrust,protein,220,g,237,50.6,0,2.2,0,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,3,Sonntag,rest,16:30,M1B,Pre-Workout Turkey Potato Bowl,M1B,Pre-Workout Turkey Potato Bowl,potato_boiled,Kartoffeln gekocht,carb,300,g,231,5.7,50.1,0.3,5.4,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,3,Sonntag,rest,16:30,M1B,Pre-Workout Turkey Potato Bowl,M1B,Pre-Workout Turkey Potato Bowl,zucchini,Zucchini,vegetable,250,g,42,3.0,7.8,0.8,2.5,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,3,Sonntag,rest,16:30,M1B,Pre-Workout Turkey Potato Bowl,M1B,Pre-Workout Turkey Potato Bowl,olive_oil,Olivenöl,fat,6,g,54,0,0,6,0,,,,false,,,,
+day_meal_total,1800_kcal_cut_plan_v1,3,Sonntag,rest,16:30,M1B,Pre-Workout Turkey Potato Bowl,M1B,Pre-Workout Turkey Potato Bowl,,,,,,564,59.3,57.9,9.3,7.9,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,3,Sonntag,rest,20:45,M2B,Post-Workout Salmon Eggs Quark Plate,M2B,Post-Workout Salmon Eggs Quark Plate,salmon_raw,Lachs,protein,220,g,458,44.0,0,30.8,0,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,3,Sonntag,rest,20:45,M2B,Post-Workout Salmon Eggs Quark Plate,M2B,Post-Workout Salmon Eggs Quark Plate,eggs,Eier,protein,2,pcs,156,13.0,1.2,11.0,0,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,3,Sonntag,rest,20:45,M2B,Post-Workout Salmon Eggs Quark Plate,M2B,Post-Workout Salmon Eggs Quark Plate,spinach,Spinat,vegetable,250,g,58,7.3,3.8,1.0,5.5,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,3,Sonntag,rest,20:45,M2B,Post-Workout Salmon Eggs Quark Plate,M2B,Post-Workout Salmon Eggs Quark Plate,quark_lowfat,Magerquark,protein,250,g,168,30.0,10.0,0.5,0,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,3,Sonntag,rest,20:45,M2B,Post-Workout Salmon Eggs Quark Plate,M2B,Post-Workout Salmon Eggs Quark Plate,berries_frozen,Beeren TK,fruit,100,g,43,1.0,8.0,0.5,4.0,,,,false,,,,
+day_meal_total,1800_kcal_cut_plan_v1,3,Sonntag,rest,20:45,M2B,Post-Workout Salmon Eggs Quark Plate,M2B,Post-Workout Salmon Eggs Quark Plate,,,,,,883,95.3,23.0,43.8,9.5,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,3,Sonntag,rest,22:15,SN1,Optional Protein Snack,SN1,Optional Protein Snack,whey,Proteinshake,protein,30,g,120,24.0,3.0,2.0,0,,,,true,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,3,Sonntag,rest,22:15,SN1,Optional Protein Snack,SN1,Optional Protein Snack,almonds,Mandeln,fat,15,g,87,3.2,1.5,7.7,1.8,,,,true,,,,
+day_meal_total,1800_kcal_cut_plan_v1,3,Sonntag,rest,22:15,SN1,Optional Protein Snack,SN1,Optional Protein Snack,,,,,,207,27.2,4.5,9.7,1.8,,,,true,,,,
+day_total_mandatory,1800_kcal_cut_plan_v1,3,Sonntag,rest,,,,,,,,,,,1447,154.6,80.9,53.1,17.4,,,,,,,,Summe ohne optionalen Snack
+day_total_with_optional_snack,1800_kcal_cut_plan_v1,3,Sonntag,rest,,,,,,,,,,,1654,181.8,85.4,62.8,19.2,,,,,,,,Summe mit optionalem Snack
+daily_schedule,1800_kcal_cut_plan_v1,4,Montag,training,09:00-17:00,,,,,,,,,,,,,,,,,,,,,,Arbeit
+daily_schedule,1800_kcal_cut_plan_v1,4,Montag,training,16:30,M1A,Pre-Workout Chicken Rice Bowl,,,,,,,,,,,,,,,,,,,,Meal 1 / Pre-Workout oder erste Hauptmahlzeit
+daily_schedule,1800_kcal_cut_plan_v1,4,Montag,training,18:30,,,,,,,,,,,,,,,,,,,Glutes & Beine,70,9000,Training oder Aktivität
+daily_schedule,1800_kcal_cut_plan_v1,4,Montag,training,20:45,M2A,Post-Workout Beef Eggs Skyr Bowl,,,,,,,,,,,,,,,,,,,,Meal 2 / Post-Workout oder Abendessen
+daily_schedule,1800_kcal_cut_plan_v1,4,Montag,training,22:15,SN1,Optional Protein Snack,,,,,,,,,,,,,,,,true,,,,"Nur wenn Hunger, Protein fehlt oder Kalorien noch offen sind"
+day_meal_ingredient,1800_kcal_cut_plan_v1,4,Montag,training,16:30,M1A,Pre-Workout Chicken Rice Bowl,M1A,Pre-Workout Chicken Rice Bowl,chicken_breast_raw,Hähnchenbrust,protein,220,g,242,50.6,0,2.6,0,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,4,Montag,training,16:30,M1A,Pre-Workout Chicken Rice Bowl,M1A,Pre-Workout Chicken Rice Bowl,rice_cooked,Reis gekocht,carb,180,g,234,4.3,50.4,0.5,0.7,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,4,Montag,training,16:30,M1A,Pre-Workout Chicken Rice Bowl,M1A,Pre-Workout Chicken Rice Bowl,broccoli,Brokkoli,vegetable,200,g,68,5.6,13.2,0.8,6.0,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,4,Montag,training,16:30,M1A,Pre-Workout Chicken Rice Bowl,M1A,Pre-Workout Chicken Rice Bowl,olive_oil,Olivenöl,fat,8,g,72,0,0,8,0,,,,false,,,,
+day_meal_total,1800_kcal_cut_plan_v1,4,Montag,training,16:30,M1A,Pre-Workout Chicken Rice Bowl,M1A,Pre-Workout Chicken Rice Bowl,,,,,,616,60.5,63.6,11.9,6.7,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,4,Montag,training,20:45,M2A,Post-Workout Beef Eggs Skyr Bowl,M2A,Post-Workout Beef Eggs Skyr Bowl,lean_ground_beef_raw,Mageres Hackfleisch,protein,250,g,338,52.5,0,12.5,0,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,4,Montag,training,20:45,M2A,Post-Workout Beef Eggs Skyr Bowl,M2A,Post-Workout Beef Eggs Skyr Bowl,eggs,Eier,protein,2,pcs,156,13.0,1.2,11.0,0,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,4,Montag,training,20:45,M2A,Post-Workout Beef Eggs Skyr Bowl,M2A,Post-Workout Beef Eggs Skyr Bowl,bell_pepper,Paprika,vegetable,200,g,62,2.0,12.0,0.6,4.2,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,4,Montag,training,20:45,M2A,Post-Workout Beef Eggs Skyr Bowl,M2A,Post-Workout Beef Eggs Skyr Bowl,skyr,Skyr,protein,300,g,189,33.0,12.0,0.6,0,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,4,Montag,training,20:45,M2A,Post-Workout Beef Eggs Skyr Bowl,M2A,Post-Workout Beef Eggs Skyr Bowl,berries_frozen,Beeren TK,fruit,100,g,43,1.0,8.0,0.5,4.0,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,4,Montag,training,20:45,M2A,Post-Workout Beef Eggs Skyr Bowl,M2A,Post-Workout Beef Eggs Skyr Bowl,olive_oil,Olivenöl,fat,10,g,90,0,0,10,0,,,,false,,,,
+day_meal_total,1800_kcal_cut_plan_v1,4,Montag,training,20:45,M2A,Post-Workout Beef Eggs Skyr Bowl,M2A,Post-Workout Beef Eggs Skyr Bowl,,,,,,878,101.5,33.2,35.2,8.2,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,4,Montag,training,22:15,SN1,Optional Protein Snack,SN1,Optional Protein Snack,whey,Proteinshake,protein,30,g,120,24.0,3.0,2.0,0,,,,true,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,4,Montag,training,22:15,SN1,Optional Protein Snack,SN1,Optional Protein Snack,almonds,Mandeln,fat,15,g,87,3.2,1.5,7.7,1.8,,,,true,,,,
+day_meal_total,1800_kcal_cut_plan_v1,4,Montag,training,22:15,SN1,Optional Protein Snack,SN1,Optional Protein Snack,,,,,,207,27.2,4.5,9.7,1.8,,,,true,,,,
+day_total_mandatory,1800_kcal_cut_plan_v1,4,Montag,training,,,,,,,,,,,1494,162.0,96.8,47.1,14.9,,,,,,,,Summe ohne optionalen Snack
+day_total_with_optional_snack,1800_kcal_cut_plan_v1,4,Montag,training,,,,,,,,,,,1701,189.2,101.3,56.8,16.7,,,,,,,,Summe mit optionalem Snack
+daily_schedule,1800_kcal_cut_plan_v1,4,Dienstag,training,09:00-17:00,,,,,,,,,,,,,,,,,,,,,,Arbeit
+daily_schedule,1800_kcal_cut_plan_v1,4,Dienstag,training,16:30,M1B,Pre-Workout Turkey Potato Bowl,,,,,,,,,,,,,,,,,,,,Meal 1 / Pre-Workout oder erste Hauptmahlzeit
+daily_schedule,1800_kcal_cut_plan_v1,4,Dienstag,training,18:30,,,,,,,,,,,,,,,,,,,Oberkörper leicht,60,9000,Training oder Aktivität
+daily_schedule,1800_kcal_cut_plan_v1,4,Dienstag,training,20:45,M2A,Post-Workout Beef Eggs Skyr Bowl,,,,,,,,,,,,,,,,,,,,Meal 2 / Post-Workout oder Abendessen
+daily_schedule,1800_kcal_cut_plan_v1,4,Dienstag,training,22:15,SN1,Optional Protein Snack,,,,,,,,,,,,,,,,true,,,,"Nur wenn Hunger, Protein fehlt oder Kalorien noch offen sind"
+day_meal_ingredient,1800_kcal_cut_plan_v1,4,Dienstag,training,16:30,M1B,Pre-Workout Turkey Potato Bowl,M1B,Pre-Workout Turkey Potato Bowl,turkey_breast_raw,Putenbrust,protein,220,g,237,50.6,0,2.2,0,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,4,Dienstag,training,16:30,M1B,Pre-Workout Turkey Potato Bowl,M1B,Pre-Workout Turkey Potato Bowl,potato_boiled,Kartoffeln gekocht,carb,300,g,231,5.7,50.1,0.3,5.4,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,4,Dienstag,training,16:30,M1B,Pre-Workout Turkey Potato Bowl,M1B,Pre-Workout Turkey Potato Bowl,zucchini,Zucchini,vegetable,250,g,42,3.0,7.8,0.8,2.5,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,4,Dienstag,training,16:30,M1B,Pre-Workout Turkey Potato Bowl,M1B,Pre-Workout Turkey Potato Bowl,olive_oil,Olivenöl,fat,6,g,54,0,0,6,0,,,,false,,,,
+day_meal_total,1800_kcal_cut_plan_v1,4,Dienstag,training,16:30,M1B,Pre-Workout Turkey Potato Bowl,M1B,Pre-Workout Turkey Potato Bowl,,,,,,564,59.3,57.9,9.3,7.9,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,4,Dienstag,training,20:45,M2A,Post-Workout Beef Eggs Skyr Bowl,M2A,Post-Workout Beef Eggs Skyr Bowl,lean_ground_beef_raw,Mageres Hackfleisch,protein,250,g,338,52.5,0,12.5,0,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,4,Dienstag,training,20:45,M2A,Post-Workout Beef Eggs Skyr Bowl,M2A,Post-Workout Beef Eggs Skyr Bowl,eggs,Eier,protein,2,pcs,156,13.0,1.2,11.0,0,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,4,Dienstag,training,20:45,M2A,Post-Workout Beef Eggs Skyr Bowl,M2A,Post-Workout Beef Eggs Skyr Bowl,bell_pepper,Paprika,vegetable,200,g,62,2.0,12.0,0.6,4.2,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,4,Dienstag,training,20:45,M2A,Post-Workout Beef Eggs Skyr Bowl,M2A,Post-Workout Beef Eggs Skyr Bowl,skyr,Skyr,protein,300,g,189,33.0,12.0,0.6,0,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,4,Dienstag,training,20:45,M2A,Post-Workout Beef Eggs Skyr Bowl,M2A,Post-Workout Beef Eggs Skyr Bowl,berries_frozen,Beeren TK,fruit,100,g,43,1.0,8.0,0.5,4.0,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,4,Dienstag,training,20:45,M2A,Post-Workout Beef Eggs Skyr Bowl,M2A,Post-Workout Beef Eggs Skyr Bowl,olive_oil,Olivenöl,fat,10,g,90,0,0,10,0,,,,false,,,,
+day_meal_total,1800_kcal_cut_plan_v1,4,Dienstag,training,20:45,M2A,Post-Workout Beef Eggs Skyr Bowl,M2A,Post-Workout Beef Eggs Skyr Bowl,,,,,,878,101.5,33.2,35.2,8.2,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,4,Dienstag,training,22:15,SN1,Optional Protein Snack,SN1,Optional Protein Snack,whey,Proteinshake,protein,30,g,120,24.0,3.0,2.0,0,,,,true,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,4,Dienstag,training,22:15,SN1,Optional Protein Snack,SN1,Optional Protein Snack,almonds,Mandeln,fat,15,g,87,3.2,1.5,7.7,1.8,,,,true,,,,
+day_meal_total,1800_kcal_cut_plan_v1,4,Dienstag,training,22:15,SN1,Optional Protein Snack,SN1,Optional Protein Snack,,,,,,207,27.2,4.5,9.7,1.8,,,,true,,,,
+day_total_mandatory,1800_kcal_cut_plan_v1,4,Dienstag,training,,,,,,,,,,,1442,160.8,91.1,44.5,16.1,,,,,,,,Summe ohne optionalen Snack
+day_total_with_optional_snack,1800_kcal_cut_plan_v1,4,Dienstag,training,,,,,,,,,,,1649,188.0,95.6,54.2,17.9,,,,,,,,Summe mit optionalem Snack
+daily_schedule,1800_kcal_cut_plan_v1,4,Mittwoch,rest,09:00-17:00,,,,,,,,,,,,,,,,,,,,,,Arbeit
+daily_schedule,1800_kcal_cut_plan_v1,4,Mittwoch,rest,16:30,M1B,Pre-Workout Turkey Potato Bowl,,,,,,,,,,,,,,,,,,,,Meal 1 / Pre-Workout oder erste Hauptmahlzeit
+daily_schedule,1800_kcal_cut_plan_v1,4,Mittwoch,rest,18:30,,,,,,,,,,,,,,,,,,,Schritte + Mobility,25,10000,Training oder Aktivität
+daily_schedule,1800_kcal_cut_plan_v1,4,Mittwoch,rest,20:45,M2B,Post-Workout Salmon Eggs Quark Plate,,,,,,,,,,,,,,,,,,,,Meal 2 / Post-Workout oder Abendessen
+daily_schedule,1800_kcal_cut_plan_v1,4,Mittwoch,rest,22:15,SN1,Optional Protein Snack,,,,,,,,,,,,,,,,true,,,,"Nur wenn Hunger, Protein fehlt oder Kalorien noch offen sind"
+day_meal_ingredient,1800_kcal_cut_plan_v1,4,Mittwoch,rest,16:30,M1B,Pre-Workout Turkey Potato Bowl,M1B,Pre-Workout Turkey Potato Bowl,turkey_breast_raw,Putenbrust,protein,220,g,237,50.6,0,2.2,0,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,4,Mittwoch,rest,16:30,M1B,Pre-Workout Turkey Potato Bowl,M1B,Pre-Workout Turkey Potato Bowl,potato_boiled,Kartoffeln gekocht,carb,300,g,231,5.7,50.1,0.3,5.4,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,4,Mittwoch,rest,16:30,M1B,Pre-Workout Turkey Potato Bowl,M1B,Pre-Workout Turkey Potato Bowl,zucchini,Zucchini,vegetable,250,g,42,3.0,7.8,0.8,2.5,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,4,Mittwoch,rest,16:30,M1B,Pre-Workout Turkey Potato Bowl,M1B,Pre-Workout Turkey Potato Bowl,olive_oil,Olivenöl,fat,6,g,54,0,0,6,0,,,,false,,,,
+day_meal_total,1800_kcal_cut_plan_v1,4,Mittwoch,rest,16:30,M1B,Pre-Workout Turkey Potato Bowl,M1B,Pre-Workout Turkey Potato Bowl,,,,,,564,59.3,57.9,9.3,7.9,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,4,Mittwoch,rest,20:45,M2B,Post-Workout Salmon Eggs Quark Plate,M2B,Post-Workout Salmon Eggs Quark Plate,salmon_raw,Lachs,protein,220,g,458,44.0,0,30.8,0,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,4,Mittwoch,rest,20:45,M2B,Post-Workout Salmon Eggs Quark Plate,M2B,Post-Workout Salmon Eggs Quark Plate,eggs,Eier,protein,2,pcs,156,13.0,1.2,11.0,0,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,4,Mittwoch,rest,20:45,M2B,Post-Workout Salmon Eggs Quark Plate,M2B,Post-Workout Salmon Eggs Quark Plate,spinach,Spinat,vegetable,250,g,58,7.3,3.8,1.0,5.5,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,4,Mittwoch,rest,20:45,M2B,Post-Workout Salmon Eggs Quark Plate,M2B,Post-Workout Salmon Eggs Quark Plate,quark_lowfat,Magerquark,protein,250,g,168,30.0,10.0,0.5,0,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,4,Mittwoch,rest,20:45,M2B,Post-Workout Salmon Eggs Quark Plate,M2B,Post-Workout Salmon Eggs Quark Plate,berries_frozen,Beeren TK,fruit,100,g,43,1.0,8.0,0.5,4.0,,,,false,,,,
+day_meal_total,1800_kcal_cut_plan_v1,4,Mittwoch,rest,20:45,M2B,Post-Workout Salmon Eggs Quark Plate,M2B,Post-Workout Salmon Eggs Quark Plate,,,,,,883,95.3,23.0,43.8,9.5,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,4,Mittwoch,rest,22:15,SN1,Optional Protein Snack,SN1,Optional Protein Snack,whey,Proteinshake,protein,30,g,120,24.0,3.0,2.0,0,,,,true,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,4,Mittwoch,rest,22:15,SN1,Optional Protein Snack,SN1,Optional Protein Snack,almonds,Mandeln,fat,15,g,87,3.2,1.5,7.7,1.8,,,,true,,,,
+day_meal_total,1800_kcal_cut_plan_v1,4,Mittwoch,rest,22:15,SN1,Optional Protein Snack,SN1,Optional Protein Snack,,,,,,207,27.2,4.5,9.7,1.8,,,,true,,,,
+day_total_mandatory,1800_kcal_cut_plan_v1,4,Mittwoch,rest,,,,,,,,,,,1447,154.6,80.9,53.1,17.4,,,,,,,,Summe ohne optionalen Snack
+day_total_with_optional_snack,1800_kcal_cut_plan_v1,4,Mittwoch,rest,,,,,,,,,,,1654,181.8,85.4,62.8,19.2,,,,,,,,Summe mit optionalem Snack
+daily_schedule,1800_kcal_cut_plan_v1,4,Donnerstag,training,09:00-17:00,,,,,,,,,,,,,,,,,,,,,,Arbeit
+daily_schedule,1800_kcal_cut_plan_v1,4,Donnerstag,training,16:30,M1A,Pre-Workout Chicken Rice Bowl,,,,,,,,,,,,,,,,,,,,Meal 1 / Pre-Workout oder erste Hauptmahlzeit
+daily_schedule,1800_kcal_cut_plan_v1,4,Donnerstag,training,18:30,,,,,,,,,,,,,,,,,,,Glutes Fokus,70,9000,Training oder Aktivität
+daily_schedule,1800_kcal_cut_plan_v1,4,Donnerstag,training,20:45,M2A,Post-Workout Beef Eggs Skyr Bowl,,,,,,,,,,,,,,,,,,,,Meal 2 / Post-Workout oder Abendessen
+daily_schedule,1800_kcal_cut_plan_v1,4,Donnerstag,training,22:15,SN1,Optional Protein Snack,,,,,,,,,,,,,,,,true,,,,"Nur wenn Hunger, Protein fehlt oder Kalorien noch offen sind"
+day_meal_ingredient,1800_kcal_cut_plan_v1,4,Donnerstag,training,16:30,M1A,Pre-Workout Chicken Rice Bowl,M1A,Pre-Workout Chicken Rice Bowl,chicken_breast_raw,Hähnchenbrust,protein,220,g,242,50.6,0,2.6,0,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,4,Donnerstag,training,16:30,M1A,Pre-Workout Chicken Rice Bowl,M1A,Pre-Workout Chicken Rice Bowl,rice_cooked,Reis gekocht,carb,180,g,234,4.3,50.4,0.5,0.7,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,4,Donnerstag,training,16:30,M1A,Pre-Workout Chicken Rice Bowl,M1A,Pre-Workout Chicken Rice Bowl,broccoli,Brokkoli,vegetable,200,g,68,5.6,13.2,0.8,6.0,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,4,Donnerstag,training,16:30,M1A,Pre-Workout Chicken Rice Bowl,M1A,Pre-Workout Chicken Rice Bowl,olive_oil,Olivenöl,fat,8,g,72,0,0,8,0,,,,false,,,,
+day_meal_total,1800_kcal_cut_plan_v1,4,Donnerstag,training,16:30,M1A,Pre-Workout Chicken Rice Bowl,M1A,Pre-Workout Chicken Rice Bowl,,,,,,616,60.5,63.6,11.9,6.7,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,4,Donnerstag,training,20:45,M2A,Post-Workout Beef Eggs Skyr Bowl,M2A,Post-Workout Beef Eggs Skyr Bowl,lean_ground_beef_raw,Mageres Hackfleisch,protein,250,g,338,52.5,0,12.5,0,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,4,Donnerstag,training,20:45,M2A,Post-Workout Beef Eggs Skyr Bowl,M2A,Post-Workout Beef Eggs Skyr Bowl,eggs,Eier,protein,2,pcs,156,13.0,1.2,11.0,0,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,4,Donnerstag,training,20:45,M2A,Post-Workout Beef Eggs Skyr Bowl,M2A,Post-Workout Beef Eggs Skyr Bowl,bell_pepper,Paprika,vegetable,200,g,62,2.0,12.0,0.6,4.2,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,4,Donnerstag,training,20:45,M2A,Post-Workout Beef Eggs Skyr Bowl,M2A,Post-Workout Beef Eggs Skyr Bowl,skyr,Skyr,protein,300,g,189,33.0,12.0,0.6,0,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,4,Donnerstag,training,20:45,M2A,Post-Workout Beef Eggs Skyr Bowl,M2A,Post-Workout Beef Eggs Skyr Bowl,berries_frozen,Beeren TK,fruit,100,g,43,1.0,8.0,0.5,4.0,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,4,Donnerstag,training,20:45,M2A,Post-Workout Beef Eggs Skyr Bowl,M2A,Post-Workout Beef Eggs Skyr Bowl,olive_oil,Olivenöl,fat,10,g,90,0,0,10,0,,,,false,,,,
+day_meal_total,1800_kcal_cut_plan_v1,4,Donnerstag,training,20:45,M2A,Post-Workout Beef Eggs Skyr Bowl,M2A,Post-Workout Beef Eggs Skyr Bowl,,,,,,878,101.5,33.2,35.2,8.2,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,4,Donnerstag,training,22:15,SN1,Optional Protein Snack,SN1,Optional Protein Snack,whey,Proteinshake,protein,30,g,120,24.0,3.0,2.0,0,,,,true,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,4,Donnerstag,training,22:15,SN1,Optional Protein Snack,SN1,Optional Protein Snack,almonds,Mandeln,fat,15,g,87,3.2,1.5,7.7,1.8,,,,true,,,,
+day_meal_total,1800_kcal_cut_plan_v1,4,Donnerstag,training,22:15,SN1,Optional Protein Snack,SN1,Optional Protein Snack,,,,,,207,27.2,4.5,9.7,1.8,,,,true,,,,
+day_total_mandatory,1800_kcal_cut_plan_v1,4,Donnerstag,training,,,,,,,,,,,1494,162.0,96.8,47.1,14.9,,,,,,,,Summe ohne optionalen Snack
+day_total_with_optional_snack,1800_kcal_cut_plan_v1,4,Donnerstag,training,,,,,,,,,,,1701,189.2,101.3,56.8,16.7,,,,,,,,Summe mit optionalem Snack
+daily_schedule,1800_kcal_cut_plan_v1,4,Freitag,training,09:00-17:00,,,,,,,,,,,,,,,,,,,,,,Arbeit
+daily_schedule,1800_kcal_cut_plan_v1,4,Freitag,training,16:30,M1B,Pre-Workout Turkey Potato Bowl,,,,,,,,,,,,,,,,,,,,Meal 1 / Pre-Workout oder erste Hauptmahlzeit
+daily_schedule,1800_kcal_cut_plan_v1,4,Freitag,training,18:30,,,,,,,,,,,,,,,,,,,Core + lockeres Cardio,50,10000,Training oder Aktivität
+daily_schedule,1800_kcal_cut_plan_v1,4,Freitag,training,20:45,M2A,Post-Workout Beef Eggs Skyr Bowl,,,,,,,,,,,,,,,,,,,,Meal 2 / Post-Workout oder Abendessen
+daily_schedule,1800_kcal_cut_plan_v1,4,Freitag,training,22:15,SN1,Optional Protein Snack,,,,,,,,,,,,,,,,true,,,,"Nur wenn Hunger, Protein fehlt oder Kalorien noch offen sind"
+day_meal_ingredient,1800_kcal_cut_plan_v1,4,Freitag,training,16:30,M1B,Pre-Workout Turkey Potato Bowl,M1B,Pre-Workout Turkey Potato Bowl,turkey_breast_raw,Putenbrust,protein,220,g,237,50.6,0,2.2,0,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,4,Freitag,training,16:30,M1B,Pre-Workout Turkey Potato Bowl,M1B,Pre-Workout Turkey Potato Bowl,potato_boiled,Kartoffeln gekocht,carb,300,g,231,5.7,50.1,0.3,5.4,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,4,Freitag,training,16:30,M1B,Pre-Workout Turkey Potato Bowl,M1B,Pre-Workout Turkey Potato Bowl,zucchini,Zucchini,vegetable,250,g,42,3.0,7.8,0.8,2.5,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,4,Freitag,training,16:30,M1B,Pre-Workout Turkey Potato Bowl,M1B,Pre-Workout Turkey Potato Bowl,olive_oil,Olivenöl,fat,6,g,54,0,0,6,0,,,,false,,,,
+day_meal_total,1800_kcal_cut_plan_v1,4,Freitag,training,16:30,M1B,Pre-Workout Turkey Potato Bowl,M1B,Pre-Workout Turkey Potato Bowl,,,,,,564,59.3,57.9,9.3,7.9,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,4,Freitag,training,20:45,M2A,Post-Workout Beef Eggs Skyr Bowl,M2A,Post-Workout Beef Eggs Skyr Bowl,lean_ground_beef_raw,Mageres Hackfleisch,protein,250,g,338,52.5,0,12.5,0,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,4,Freitag,training,20:45,M2A,Post-Workout Beef Eggs Skyr Bowl,M2A,Post-Workout Beef Eggs Skyr Bowl,eggs,Eier,protein,2,pcs,156,13.0,1.2,11.0,0,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,4,Freitag,training,20:45,M2A,Post-Workout Beef Eggs Skyr Bowl,M2A,Post-Workout Beef Eggs Skyr Bowl,bell_pepper,Paprika,vegetable,200,g,62,2.0,12.0,0.6,4.2,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,4,Freitag,training,20:45,M2A,Post-Workout Beef Eggs Skyr Bowl,M2A,Post-Workout Beef Eggs Skyr Bowl,skyr,Skyr,protein,300,g,189,33.0,12.0,0.6,0,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,4,Freitag,training,20:45,M2A,Post-Workout Beef Eggs Skyr Bowl,M2A,Post-Workout Beef Eggs Skyr Bowl,berries_frozen,Beeren TK,fruit,100,g,43,1.0,8.0,0.5,4.0,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,4,Freitag,training,20:45,M2A,Post-Workout Beef Eggs Skyr Bowl,M2A,Post-Workout Beef Eggs Skyr Bowl,olive_oil,Olivenöl,fat,10,g,90,0,0,10,0,,,,false,,,,
+day_meal_total,1800_kcal_cut_plan_v1,4,Freitag,training,20:45,M2A,Post-Workout Beef Eggs Skyr Bowl,M2A,Post-Workout Beef Eggs Skyr Bowl,,,,,,878,101.5,33.2,35.2,8.2,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,4,Freitag,training,22:15,SN1,Optional Protein Snack,SN1,Optional Protein Snack,whey,Proteinshake,protein,30,g,120,24.0,3.0,2.0,0,,,,true,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,4,Freitag,training,22:15,SN1,Optional Protein Snack,SN1,Optional Protein Snack,almonds,Mandeln,fat,15,g,87,3.2,1.5,7.7,1.8,,,,true,,,,
+day_meal_total,1800_kcal_cut_plan_v1,4,Freitag,training,22:15,SN1,Optional Protein Snack,SN1,Optional Protein Snack,,,,,,207,27.2,4.5,9.7,1.8,,,,true,,,,
+day_total_mandatory,1800_kcal_cut_plan_v1,4,Freitag,training,,,,,,,,,,,1442,160.8,91.1,44.5,16.1,,,,,,,,Summe ohne optionalen Snack
+day_total_with_optional_snack,1800_kcal_cut_plan_v1,4,Freitag,training,,,,,,,,,,,1649,188.0,95.6,54.2,17.9,,,,,,,,Summe mit optionalem Snack
+daily_schedule,1800_kcal_cut_plan_v1,4,Samstag,rest_or_optional,09:00-17:00,,,,,,,,,,,,,,,,,,,,,,Arbeit
+daily_schedule,1800_kcal_cut_plan_v1,4,Samstag,rest_or_optional,16:30,M1A,Pre-Workout Chicken Rice Bowl,,,,,,,,,,,,,,,,,,,,Meal 1 / Pre-Workout oder erste Hauptmahlzeit
+daily_schedule,1800_kcal_cut_plan_v1,4,Samstag,rest_or_optional,18:30,,,,,,,,,,,,,,,,,,,Aktiv erholen oder optional Pump,30,12000,Training oder Aktivität
+daily_schedule,1800_kcal_cut_plan_v1,4,Samstag,rest_or_optional,20:45,M2B,Post-Workout Salmon Eggs Quark Plate,,,,,,,,,,,,,,,,,,,,Meal 2 / Post-Workout oder Abendessen
+daily_schedule,1800_kcal_cut_plan_v1,4,Samstag,rest_or_optional,22:15,SN1,Optional Protein Snack,,,,,,,,,,,,,,,,true,,,,"Nur wenn Hunger, Protein fehlt oder Kalorien noch offen sind"
+day_meal_ingredient,1800_kcal_cut_plan_v1,4,Samstag,rest_or_optional,16:30,M1A,Pre-Workout Chicken Rice Bowl,M1A,Pre-Workout Chicken Rice Bowl,chicken_breast_raw,Hähnchenbrust,protein,220,g,242,50.6,0,2.6,0,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,4,Samstag,rest_or_optional,16:30,M1A,Pre-Workout Chicken Rice Bowl,M1A,Pre-Workout Chicken Rice Bowl,rice_cooked,Reis gekocht,carb,180,g,234,4.3,50.4,0.5,0.7,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,4,Samstag,rest_or_optional,16:30,M1A,Pre-Workout Chicken Rice Bowl,M1A,Pre-Workout Chicken Rice Bowl,broccoli,Brokkoli,vegetable,200,g,68,5.6,13.2,0.8,6.0,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,4,Samstag,rest_or_optional,16:30,M1A,Pre-Workout Chicken Rice Bowl,M1A,Pre-Workout Chicken Rice Bowl,olive_oil,Olivenöl,fat,8,g,72,0,0,8,0,,,,false,,,,
+day_meal_total,1800_kcal_cut_plan_v1,4,Samstag,rest_or_optional,16:30,M1A,Pre-Workout Chicken Rice Bowl,M1A,Pre-Workout Chicken Rice Bowl,,,,,,616,60.5,63.6,11.9,6.7,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,4,Samstag,rest_or_optional,20:45,M2B,Post-Workout Salmon Eggs Quark Plate,M2B,Post-Workout Salmon Eggs Quark Plate,salmon_raw,Lachs,protein,220,g,458,44.0,0,30.8,0,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,4,Samstag,rest_or_optional,20:45,M2B,Post-Workout Salmon Eggs Quark Plate,M2B,Post-Workout Salmon Eggs Quark Plate,eggs,Eier,protein,2,pcs,156,13.0,1.2,11.0,0,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,4,Samstag,rest_or_optional,20:45,M2B,Post-Workout Salmon Eggs Quark Plate,M2B,Post-Workout Salmon Eggs Quark Plate,spinach,Spinat,vegetable,250,g,58,7.3,3.8,1.0,5.5,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,4,Samstag,rest_or_optional,20:45,M2B,Post-Workout Salmon Eggs Quark Plate,M2B,Post-Workout Salmon Eggs Quark Plate,quark_lowfat,Magerquark,protein,250,g,168,30.0,10.0,0.5,0,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,4,Samstag,rest_or_optional,20:45,M2B,Post-Workout Salmon Eggs Quark Plate,M2B,Post-Workout Salmon Eggs Quark Plate,berries_frozen,Beeren TK,fruit,100,g,43,1.0,8.0,0.5,4.0,,,,false,,,,
+day_meal_total,1800_kcal_cut_plan_v1,4,Samstag,rest_or_optional,20:45,M2B,Post-Workout Salmon Eggs Quark Plate,M2B,Post-Workout Salmon Eggs Quark Plate,,,,,,883,95.3,23.0,43.8,9.5,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,4,Samstag,rest_or_optional,22:15,SN1,Optional Protein Snack,SN1,Optional Protein Snack,whey,Proteinshake,protein,30,g,120,24.0,3.0,2.0,0,,,,true,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,4,Samstag,rest_or_optional,22:15,SN1,Optional Protein Snack,SN1,Optional Protein Snack,almonds,Mandeln,fat,15,g,87,3.2,1.5,7.7,1.8,,,,true,,,,
+day_meal_total,1800_kcal_cut_plan_v1,4,Samstag,rest_or_optional,22:15,SN1,Optional Protein Snack,SN1,Optional Protein Snack,,,,,,207,27.2,4.5,9.7,1.8,,,,true,,,,
+day_total_mandatory,1800_kcal_cut_plan_v1,4,Samstag,rest_or_optional,,,,,,,,,,,1499,155.8,86.6,55.7,16.2,,,,,,,,Summe ohne optionalen Snack
+day_total_with_optional_snack,1800_kcal_cut_plan_v1,4,Samstag,rest_or_optional,,,,,,,,,,,1706,183.0,91.1,65.4,18.0,,,,,,,,Summe mit optionalem Snack
+daily_schedule,1800_kcal_cut_plan_v1,4,Sonntag,rest,09:00-17:00,,,,,,,,,,,,,,,,,,,,,,Arbeit
+daily_schedule,1800_kcal_cut_plan_v1,4,Sonntag,rest,16:30,M1B,Pre-Workout Turkey Potato Bowl,,,,,,,,,,,,,,,,,,,,Meal 1 / Pre-Workout oder erste Hauptmahlzeit
+daily_schedule,1800_kcal_cut_plan_v1,4,Sonntag,rest,18:30,,,,,,,,,,,,,,,,,,,Meal Prep + Spaziergang,20,10000,Training oder Aktivität
+daily_schedule,1800_kcal_cut_plan_v1,4,Sonntag,rest,20:45,M2B,Post-Workout Salmon Eggs Quark Plate,,,,,,,,,,,,,,,,,,,,Meal 2 / Post-Workout oder Abendessen
+daily_schedule,1800_kcal_cut_plan_v1,4,Sonntag,rest,22:15,SN1,Optional Protein Snack,,,,,,,,,,,,,,,,true,,,,"Nur wenn Hunger, Protein fehlt oder Kalorien noch offen sind"
+day_meal_ingredient,1800_kcal_cut_plan_v1,4,Sonntag,rest,16:30,M1B,Pre-Workout Turkey Potato Bowl,M1B,Pre-Workout Turkey Potato Bowl,turkey_breast_raw,Putenbrust,protein,220,g,237,50.6,0,2.2,0,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,4,Sonntag,rest,16:30,M1B,Pre-Workout Turkey Potato Bowl,M1B,Pre-Workout Turkey Potato Bowl,potato_boiled,Kartoffeln gekocht,carb,300,g,231,5.7,50.1,0.3,5.4,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,4,Sonntag,rest,16:30,M1B,Pre-Workout Turkey Potato Bowl,M1B,Pre-Workout Turkey Potato Bowl,zucchini,Zucchini,vegetable,250,g,42,3.0,7.8,0.8,2.5,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,4,Sonntag,rest,16:30,M1B,Pre-Workout Turkey Potato Bowl,M1B,Pre-Workout Turkey Potato Bowl,olive_oil,Olivenöl,fat,6,g,54,0,0,6,0,,,,false,,,,
+day_meal_total,1800_kcal_cut_plan_v1,4,Sonntag,rest,16:30,M1B,Pre-Workout Turkey Potato Bowl,M1B,Pre-Workout Turkey Potato Bowl,,,,,,564,59.3,57.9,9.3,7.9,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,4,Sonntag,rest,20:45,M2B,Post-Workout Salmon Eggs Quark Plate,M2B,Post-Workout Salmon Eggs Quark Plate,salmon_raw,Lachs,protein,220,g,458,44.0,0,30.8,0,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,4,Sonntag,rest,20:45,M2B,Post-Workout Salmon Eggs Quark Plate,M2B,Post-Workout Salmon Eggs Quark Plate,eggs,Eier,protein,2,pcs,156,13.0,1.2,11.0,0,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,4,Sonntag,rest,20:45,M2B,Post-Workout Salmon Eggs Quark Plate,M2B,Post-Workout Salmon Eggs Quark Plate,spinach,Spinat,vegetable,250,g,58,7.3,3.8,1.0,5.5,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,4,Sonntag,rest,20:45,M2B,Post-Workout Salmon Eggs Quark Plate,M2B,Post-Workout Salmon Eggs Quark Plate,quark_lowfat,Magerquark,protein,250,g,168,30.0,10.0,0.5,0,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,4,Sonntag,rest,20:45,M2B,Post-Workout Salmon Eggs Quark Plate,M2B,Post-Workout Salmon Eggs Quark Plate,berries_frozen,Beeren TK,fruit,100,g,43,1.0,8.0,0.5,4.0,,,,false,,,,
+day_meal_total,1800_kcal_cut_plan_v1,4,Sonntag,rest,20:45,M2B,Post-Workout Salmon Eggs Quark Plate,M2B,Post-Workout Salmon Eggs Quark Plate,,,,,,883,95.3,23.0,43.8,9.5,,,,false,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,4,Sonntag,rest,22:15,SN1,Optional Protein Snack,SN1,Optional Protein Snack,whey,Proteinshake,protein,30,g,120,24.0,3.0,2.0,0,,,,true,,,,
+day_meal_ingredient,1800_kcal_cut_plan_v1,4,Sonntag,rest,22:15,SN1,Optional Protein Snack,SN1,Optional Protein Snack,almonds,Mandeln,fat,15,g,87,3.2,1.5,7.7,1.8,,,,true,,,,
+day_meal_total,1800_kcal_cut_plan_v1,4,Sonntag,rest,22:15,SN1,Optional Protein Snack,SN1,Optional Protein Snack,,,,,,207,27.2,4.5,9.7,1.8,,,,true,,,,
+day_total_mandatory,1800_kcal_cut_plan_v1,4,Sonntag,rest,,,,,,,,,,,1447,154.6,80.9,53.1,17.4,,,,,,,,Summe ohne optionalen Snack
+day_total_with_optional_snack,1800_kcal_cut_plan_v1,4,Sonntag,rest,,,,,,,,,,,1654,181.8,85.4,62.8,19.2,,,,,,,,Summe mit optionalem Snack
+weekly_shopping,1800_kcal_cut_plan_v1,1,,,,,,,,almonds,Mandeln,fat,105,g,,,,,,,,Fette & Öle,,,,,Einkauf für genau 7 Tage nach Plan
+weekly_shopping,1800_kcal_cut_plan_v1,1,,,,,,,,olive_oil,Olivenöl,fat,88,g,,,,,,,,Fette & Öle,,,,,Einkauf für genau 7 Tage nach Plan
+weekly_shopping,1800_kcal_cut_plan_v1,1,,,,,,,,broccoli,Brokkoli,vegetable,600,g,,,,,,,,Gemüse,,,,,Einkauf für genau 7 Tage nach Plan
+weekly_shopping,1800_kcal_cut_plan_v1,1,,,,,,,,bell_pepper,Paprika,vegetable,800,g,,,,,,,,Gemüse,,,,,Einkauf für genau 7 Tage nach Plan
+weekly_shopping,1800_kcal_cut_plan_v1,1,,,,,,,,spinach,Spinat,vegetable,750,g,,,,,,,,Gemüse,,,,,Einkauf für genau 7 Tage nach Plan
+weekly_shopping,1800_kcal_cut_plan_v1,1,,,,,,,,zucchini,Zucchini,vegetable,1000,g,,,,,,,,Gemüse,,,,,Einkauf für genau 7 Tage nach Plan
+weekly_shopping,1800_kcal_cut_plan_v1,1,,,,,,,,potato_boiled,Kartoffeln gekocht,carb,1200,g,,,,,,,,Kohlenhydrate,,,,,Einkauf für genau 7 Tage nach Plan
+weekly_shopping,1800_kcal_cut_plan_v1,1,,,,,,,,rice_cooked,Reis gekocht,carb,540,g,,,,,,,,Kohlenhydrate,,,,,Einkauf für genau 7 Tage nach Plan
+weekly_shopping,1800_kcal_cut_plan_v1,1,,,,,,,,berries_frozen,Beeren TK,fruit,700,g,,,,,,,,Obst,,,,,Einkauf für genau 7 Tage nach Plan
+weekly_shopping,1800_kcal_cut_plan_v1,1,,,,,,,,eggs,Eier,protein,14,pcs,,,,,,,,Proteinquellen,,,,,Einkauf für genau 7 Tage nach Plan
+weekly_shopping,1800_kcal_cut_plan_v1,1,,,,,,,,chicken_breast_raw,Hähnchenbrust,protein,660,g,,,,,,,,Proteinquellen,,,,,Einkauf für genau 7 Tage nach Plan
+weekly_shopping,1800_kcal_cut_plan_v1,1,,,,,,,,salmon_raw,Lachs,protein,660,g,,,,,,,,Proteinquellen,,,,,Einkauf für genau 7 Tage nach Plan
+weekly_shopping,1800_kcal_cut_plan_v1,1,,,,,,,,lean_ground_beef_raw,Mageres Hackfleisch,protein,1000,g,,,,,,,,Proteinquellen,,,,,Einkauf für genau 7 Tage nach Plan
+weekly_shopping,1800_kcal_cut_plan_v1,1,,,,,,,,quark_lowfat,Magerquark,protein,750,g,,,,,,,,Proteinquellen,,,,,Einkauf für genau 7 Tage nach Plan
+weekly_shopping,1800_kcal_cut_plan_v1,1,,,,,,,,whey,Proteinshake,protein,210,g,,,,,,,,Proteinquellen,,,,,Einkauf für genau 7 Tage nach Plan
+weekly_shopping,1800_kcal_cut_plan_v1,1,,,,,,,,turkey_breast_raw,Putenbrust,protein,880,g,,,,,,,,Proteinquellen,,,,,Einkauf für genau 7 Tage nach Plan
+weekly_shopping,1800_kcal_cut_plan_v1,1,,,,,,,,skyr,Skyr,protein,1200,g,,,,,,,,Proteinquellen,,,,,Einkauf für genau 7 Tage nach Plan
+weekly_shopping,1800_kcal_cut_plan_v1,2,,,,,,,,almonds,Mandeln,fat,105,g,,,,,,,,Fette & Öle,,,,,Einkauf für genau 7 Tage nach Plan
+weekly_shopping,1800_kcal_cut_plan_v1,2,,,,,,,,olive_oil,Olivenöl,fat,88,g,,,,,,,,Fette & Öle,,,,,Einkauf für genau 7 Tage nach Plan
+weekly_shopping,1800_kcal_cut_plan_v1,2,,,,,,,,broccoli,Brokkoli,vegetable,600,g,,,,,,,,Gemüse,,,,,Einkauf für genau 7 Tage nach Plan
+weekly_shopping,1800_kcal_cut_plan_v1,2,,,,,,,,bell_pepper,Paprika,vegetable,800,g,,,,,,,,Gemüse,,,,,Einkauf für genau 7 Tage nach Plan
+weekly_shopping,1800_kcal_cut_plan_v1,2,,,,,,,,spinach,Spinat,vegetable,750,g,,,,,,,,Gemüse,,,,,Einkauf für genau 7 Tage nach Plan
+weekly_shopping,1800_kcal_cut_plan_v1,2,,,,,,,,zucchini,Zucchini,vegetable,1000,g,,,,,,,,Gemüse,,,,,Einkauf für genau 7 Tage nach Plan
+weekly_shopping,1800_kcal_cut_plan_v1,2,,,,,,,,potato_boiled,Kartoffeln gekocht,carb,1200,g,,,,,,,,Kohlenhydrate,,,,,Einkauf für genau 7 Tage nach Plan
+weekly_shopping,1800_kcal_cut_plan_v1,2,,,,,,,,rice_cooked,Reis gekocht,carb,540,g,,,,,,,,Kohlenhydrate,,,,,Einkauf für genau 7 Tage nach Plan
+weekly_shopping,1800_kcal_cut_plan_v1,2,,,,,,,,berries_frozen,Beeren TK,fruit,700,g,,,,,,,,Obst,,,,,Einkauf für genau 7 Tage nach Plan
+weekly_shopping,1800_kcal_cut_plan_v1,2,,,,,,,,eggs,Eier,protein,14,pcs,,,,,,,,Proteinquellen,,,,,Einkauf für genau 7 Tage nach Plan
+weekly_shopping,1800_kcal_cut_plan_v1,2,,,,,,,,chicken_breast_raw,Hähnchenbrust,protein,660,g,,,,,,,,Proteinquellen,,,,,Einkauf für genau 7 Tage nach Plan
+weekly_shopping,1800_kcal_cut_plan_v1,2,,,,,,,,salmon_raw,Lachs,protein,660,g,,,,,,,,Proteinquellen,,,,,Einkauf für genau 7 Tage nach Plan
+weekly_shopping,1800_kcal_cut_plan_v1,2,,,,,,,,lean_ground_beef_raw,Mageres Hackfleisch,protein,1000,g,,,,,,,,Proteinquellen,,,,,Einkauf für genau 7 Tage nach Plan
+weekly_shopping,1800_kcal_cut_plan_v1,2,,,,,,,,quark_lowfat,Magerquark,protein,750,g,,,,,,,,Proteinquellen,,,,,Einkauf für genau 7 Tage nach Plan
+weekly_shopping,1800_kcal_cut_plan_v1,2,,,,,,,,whey,Proteinshake,protein,210,g,,,,,,,,Proteinquellen,,,,,Einkauf für genau 7 Tage nach Plan
+weekly_shopping,1800_kcal_cut_plan_v1,2,,,,,,,,turkey_breast_raw,Putenbrust,protein,880,g,,,,,,,,Proteinquellen,,,,,Einkauf für genau 7 Tage nach Plan
+weekly_shopping,1800_kcal_cut_plan_v1,2,,,,,,,,skyr,Skyr,protein,1200,g,,,,,,,,Proteinquellen,,,,,Einkauf für genau 7 Tage nach Plan
+weekly_shopping,1800_kcal_cut_plan_v1,3,,,,,,,,almonds,Mandeln,fat,105,g,,,,,,,,Fette & Öle,,,,,Einkauf für genau 7 Tage nach Plan
+weekly_shopping,1800_kcal_cut_plan_v1,3,,,,,,,,olive_oil,Olivenöl,fat,88,g,,,,,,,,Fette & Öle,,,,,Einkauf für genau 7 Tage nach Plan
+weekly_shopping,1800_kcal_cut_plan_v1,3,,,,,,,,broccoli,Brokkoli,vegetable,600,g,,,,,,,,Gemüse,,,,,Einkauf für genau 7 Tage nach Plan
+weekly_shopping,1800_kcal_cut_plan_v1,3,,,,,,,,bell_pepper,Paprika,vegetable,800,g,,,,,,,,Gemüse,,,,,Einkauf für genau 7 Tage nach Plan
+weekly_shopping,1800_kcal_cut_plan_v1,3,,,,,,,,spinach,Spinat,vegetable,750,g,,,,,,,,Gemüse,,,,,Einkauf für genau 7 Tage nach Plan
+weekly_shopping,1800_kcal_cut_plan_v1,3,,,,,,,,zucchini,Zucchini,vegetable,1000,g,,,,,,,,Gemüse,,,,,Einkauf für genau 7 Tage nach Plan
+weekly_shopping,1800_kcal_cut_plan_v1,3,,,,,,,,potato_boiled,Kartoffeln gekocht,carb,1200,g,,,,,,,,Kohlenhydrate,,,,,Einkauf für genau 7 Tage nach Plan
+weekly_shopping,1800_kcal_cut_plan_v1,3,,,,,,,,rice_cooked,Reis gekocht,carb,540,g,,,,,,,,Kohlenhydrate,,,,,Einkauf für genau 7 Tage nach Plan
+weekly_shopping,1800_kcal_cut_plan_v1,3,,,,,,,,berries_frozen,Beeren TK,fruit,700,g,,,,,,,,Obst,,,,,Einkauf für genau 7 Tage nach Plan
+weekly_shopping,1800_kcal_cut_plan_v1,3,,,,,,,,eggs,Eier,protein,14,pcs,,,,,,,,Proteinquellen,,,,,Einkauf für genau 7 Tage nach Plan
+weekly_shopping,1800_kcal_cut_plan_v1,3,,,,,,,,chicken_breast_raw,Hähnchenbrust,protein,660,g,,,,,,,,Proteinquellen,,,,,Einkauf für genau 7 Tage nach Plan
+weekly_shopping,1800_kcal_cut_plan_v1,3,,,,,,,,salmon_raw,Lachs,protein,660,g,,,,,,,,Proteinquellen,,,,,Einkauf für genau 7 Tage nach Plan
+weekly_shopping,1800_kcal_cut_plan_v1,3,,,,,,,,lean_ground_beef_raw,Mageres Hackfleisch,protein,1000,g,,,,,,,,Proteinquellen,,,,,Einkauf für genau 7 Tage nach Plan
+weekly_shopping,1800_kcal_cut_plan_v1,3,,,,,,,,quark_lowfat,Magerquark,protein,750,g,,,,,,,,Proteinquellen,,,,,Einkauf für genau 7 Tage nach Plan
+weekly_shopping,1800_kcal_cut_plan_v1,3,,,,,,,,whey,Proteinshake,protein,210,g,,,,,,,,Proteinquellen,,,,,Einkauf für genau 7 Tage nach Plan
+weekly_shopping,1800_kcal_cut_plan_v1,3,,,,,,,,turkey_breast_raw,Putenbrust,protein,880,g,,,,,,,,Proteinquellen,,,,,Einkauf für genau 7 Tage nach Plan
+weekly_shopping,1800_kcal_cut_plan_v1,3,,,,,,,,skyr,Skyr,protein,1200,g,,,,,,,,Proteinquellen,,,,,Einkauf für genau 7 Tage nach Plan
+weekly_shopping,1800_kcal_cut_plan_v1,4,,,,,,,,almonds,Mandeln,fat,105,g,,,,,,,,Fette & Öle,,,,,Einkauf für genau 7 Tage nach Plan
+weekly_shopping,1800_kcal_cut_plan_v1,4,,,,,,,,olive_oil,Olivenöl,fat,88,g,,,,,,,,Fette & Öle,,,,,Einkauf für genau 7 Tage nach Plan
+weekly_shopping,1800_kcal_cut_plan_v1,4,,,,,,,,broccoli,Brokkoli,vegetable,600,g,,,,,,,,Gemüse,,,,,Einkauf für genau 7 Tage nach Plan
+weekly_shopping,1800_kcal_cut_plan_v1,4,,,,,,,,bell_pepper,Paprika,vegetable,800,g,,,,,,,,Gemüse,,,,,Einkauf für genau 7 Tage nach Plan
+weekly_shopping,1800_kcal_cut_plan_v1,4,,,,,,,,spinach,Spinat,vegetable,750,g,,,,,,,,Gemüse,,,,,Einkauf für genau 7 Tage nach Plan
+weekly_shopping,1800_kcal_cut_plan_v1,4,,,,,,,,zucchini,Zucchini,vegetable,1000,g,,,,,,,,Gemüse,,,,,Einkauf für genau 7 Tage nach Plan
+weekly_shopping,1800_kcal_cut_plan_v1,4,,,,,,,,potato_boiled,Kartoffeln gekocht,carb,1200,g,,,,,,,,Kohlenhydrate,,,,,Einkauf für genau 7 Tage nach Plan
+weekly_shopping,1800_kcal_cut_plan_v1,4,,,,,,,,rice_cooked,Reis gekocht,carb,540,g,,,,,,,,Kohlenhydrate,,,,,Einkauf für genau 7 Tage nach Plan
+weekly_shopping,1800_kcal_cut_plan_v1,4,,,,,,,,berries_frozen,Beeren TK,fruit,700,g,,,,,,,,Obst,,,,,Einkauf für genau 7 Tage nach Plan
+weekly_shopping,1800_kcal_cut_plan_v1,4,,,,,,,,eggs,Eier,protein,14,pcs,,,,,,,,Proteinquellen,,,,,Einkauf für genau 7 Tage nach Plan
+weekly_shopping,1800_kcal_cut_plan_v1,4,,,,,,,,chicken_breast_raw,Hähnchenbrust,protein,660,g,,,,,,,,Proteinquellen,,,,,Einkauf für genau 7 Tage nach Plan
+weekly_shopping,1800_kcal_cut_plan_v1,4,,,,,,,,salmon_raw,Lachs,protein,660,g,,,,,,,,Proteinquellen,,,,,Einkauf für genau 7 Tage nach Plan
+weekly_shopping,1800_kcal_cut_plan_v1,4,,,,,,,,lean_ground_beef_raw,Mageres Hackfleisch,protein,1000,g,,,,,,,,Proteinquellen,,,,,Einkauf für genau 7 Tage nach Plan
+weekly_shopping,1800_kcal_cut_plan_v1,4,,,,,,,,quark_lowfat,Magerquark,protein,750,g,,,,,,,,Proteinquellen,,,,,Einkauf für genau 7 Tage nach Plan
+weekly_shopping,1800_kcal_cut_plan_v1,4,,,,,,,,whey,Proteinshake,protein,210,g,,,,,,,,Proteinquellen,,,,,Einkauf für genau 7 Tage nach Plan
+weekly_shopping,1800_kcal_cut_plan_v1,4,,,,,,,,turkey_breast_raw,Putenbrust,protein,880,g,,,,,,,,Proteinquellen,,,,,Einkauf für genau 7 Tage nach Plan
+weekly_shopping,1800_kcal_cut_plan_v1,4,,,,,,,,skyr,Skyr,protein,1200,g,,,,,,,,Proteinquellen,,,,,Einkauf für genau 7 Tage nach Plan
+meal_prep_header,1800_kcal_cut_plan_v1,1,Sonntag,,,,,,,,,,,,,,,,,,,,,,,,Meal-Prep-Session
+meal_prep_step,1800_kcal_cut_plan_v1,1,Sonntag,,,,,,,,,,,,,,,,,1,Reis für Montag und Dienstag vorkochen.,,,,,,
+meal_prep_step,1800_kcal_cut_plan_v1,1,Sonntag,,,,,,,,,,,,,,,,,2,Kartoffeln für Dienstag und Mittwoch vorkochen.,,,,,,
+meal_prep_step,1800_kcal_cut_plan_v1,1,Sonntag,,,,,,,,,,,,,,,,,3,Hähnchen und Pute für 3 Tage braten oder backen.,,,,,,
+meal_prep_step,1800_kcal_cut_plan_v1,1,Sonntag,,,,,,,,,,,,,,,,,4,Hackfleisch für 2 Tage anbraten.,,,,,,
+meal_prep_step,1800_kcal_cut_plan_v1,1,Sonntag,,,,,,,,,,,,,,,,,5,"Brokkoli, Zucchini und Paprika waschen, schneiden und boxen.",,,,,,
+meal_prep_step,1800_kcal_cut_plan_v1,1,Sonntag,,,,,,,,,,,,,,,,,6,Skyr/Quark-Portionen abwiegen und Beeren bereitstellen.,,,,,,
+meal_prep_header,1800_kcal_cut_plan_v1,1,Mittwoch,,,,,,,,,,,,,,,,,,,,,,,,Meal-Prep-Session
+meal_prep_step,1800_kcal_cut_plan_v1,1,Mittwoch,,,,,,,,,,,,,,,,,1,Reis für Donnerstag bis Samstag vorkochen.,,,,,,
+meal_prep_step,1800_kcal_cut_plan_v1,1,Mittwoch,,,,,,,,,,,,,,,,,2,Kartoffeln für Freitag bis Sonntag vorkochen.,,,,,,
+meal_prep_step,1800_kcal_cut_plan_v1,1,Mittwoch,,,,,,,,,,,,,,,,,3,Neue Portion Hähnchen oder Pute vorbereiten.,,,,,,
+meal_prep_step,1800_kcal_cut_plan_v1,1,Mittwoch,,,,,,,,,,,,,,,,,4,Hackfleisch für Donnerstag und Freitag anbraten.,,,,,,
+meal_prep_step,1800_kcal_cut_plan_v1,1,Mittwoch,,,,,,,,,,,,,,,,,5,Lachs für Samstag/Sonntag frisch kaufen oder vorbereiten.,,,,,,
+meal_prep_step,1800_kcal_cut_plan_v1,1,Mittwoch,,,,,,,,,,,,,,,,,6,Gemüseboxen neu auffüllen.,,,,,,
+meal_prep_header,1800_kcal_cut_plan_v1,2,Sonntag,,,,,,,,,,,,,,,,,,,,,,,,Meal-Prep-Session
+meal_prep_step,1800_kcal_cut_plan_v1,2,Sonntag,,,,,,,,,,,,,,,,,1,Reis für Montag und Dienstag vorkochen.,,,,,,
+meal_prep_step,1800_kcal_cut_plan_v1,2,Sonntag,,,,,,,,,,,,,,,,,2,Kartoffeln für Dienstag und Mittwoch vorkochen.,,,,,,
+meal_prep_step,1800_kcal_cut_plan_v1,2,Sonntag,,,,,,,,,,,,,,,,,3,Hähnchen und Pute für 3 Tage braten oder backen.,,,,,,
+meal_prep_step,1800_kcal_cut_plan_v1,2,Sonntag,,,,,,,,,,,,,,,,,4,Hackfleisch für 2 Tage anbraten.,,,,,,
+meal_prep_step,1800_kcal_cut_plan_v1,2,Sonntag,,,,,,,,,,,,,,,,,5,"Brokkoli, Zucchini und Paprika waschen, schneiden und boxen.",,,,,,
+meal_prep_step,1800_kcal_cut_plan_v1,2,Sonntag,,,,,,,,,,,,,,,,,6,Skyr/Quark-Portionen abwiegen und Beeren bereitstellen.,,,,,,
+meal_prep_header,1800_kcal_cut_plan_v1,2,Mittwoch,,,,,,,,,,,,,,,,,,,,,,,,Meal-Prep-Session
+meal_prep_step,1800_kcal_cut_plan_v1,2,Mittwoch,,,,,,,,,,,,,,,,,1,Reis für Donnerstag bis Samstag vorkochen.,,,,,,
+meal_prep_step,1800_kcal_cut_plan_v1,2,Mittwoch,,,,,,,,,,,,,,,,,2,Kartoffeln für Freitag bis Sonntag vorkochen.,,,,,,
+meal_prep_step,1800_kcal_cut_plan_v1,2,Mittwoch,,,,,,,,,,,,,,,,,3,Neue Portion Hähnchen oder Pute vorbereiten.,,,,,,
+meal_prep_step,1800_kcal_cut_plan_v1,2,Mittwoch,,,,,,,,,,,,,,,,,4,Hackfleisch für Donnerstag und Freitag anbraten.,,,,,,
+meal_prep_step,1800_kcal_cut_plan_v1,2,Mittwoch,,,,,,,,,,,,,,,,,5,Lachs für Samstag/Sonntag frisch kaufen oder vorbereiten.,,,,,,
+meal_prep_step,1800_kcal_cut_plan_v1,2,Mittwoch,,,,,,,,,,,,,,,,,6,Gemüseboxen neu auffüllen.,,,,,,
+meal_prep_header,1800_kcal_cut_plan_v1,3,Sonntag,,,,,,,,,,,,,,,,,,,,,,,,Meal-Prep-Session
+meal_prep_step,1800_kcal_cut_plan_v1,3,Sonntag,,,,,,,,,,,,,,,,,1,Reis für Montag und Dienstag vorkochen.,,,,,,
+meal_prep_step,1800_kcal_cut_plan_v1,3,Sonntag,,,,,,,,,,,,,,,,,2,Kartoffeln für Dienstag und Mittwoch vorkochen.,,,,,,
+meal_prep_step,1800_kcal_cut_plan_v1,3,Sonntag,,,,,,,,,,,,,,,,,3,Hähnchen und Pute für 3 Tage braten oder backen.,,,,,,
+meal_prep_step,1800_kcal_cut_plan_v1,3,Sonntag,,,,,,,,,,,,,,,,,4,Hackfleisch für 2 Tage anbraten.,,,,,,
+meal_prep_step,1800_kcal_cut_plan_v1,3,Sonntag,,,,,,,,,,,,,,,,,5,"Brokkoli, Zucchini und Paprika waschen, schneiden und boxen.",,,,,,
+meal_prep_step,1800_kcal_cut_plan_v1,3,Sonntag,,,,,,,,,,,,,,,,,6,Skyr/Quark-Portionen abwiegen und Beeren bereitstellen.,,,,,,
+meal_prep_header,1800_kcal_cut_plan_v1,3,Mittwoch,,,,,,,,,,,,,,,,,,,,,,,,Meal-Prep-Session
+meal_prep_step,1800_kcal_cut_plan_v1,3,Mittwoch,,,,,,,,,,,,,,,,,1,Reis für Donnerstag bis Samstag vorkochen.,,,,,,
+meal_prep_step,1800_kcal_cut_plan_v1,3,Mittwoch,,,,,,,,,,,,,,,,,2,Kartoffeln für Freitag bis Sonntag vorkochen.,,,,,,
+meal_prep_step,1800_kcal_cut_plan_v1,3,Mittwoch,,,,,,,,,,,,,,,,,3,Neue Portion Hähnchen oder Pute vorbereiten.,,,,,,
+meal_prep_step,1800_kcal_cut_plan_v1,3,Mittwoch,,,,,,,,,,,,,,,,,4,Hackfleisch für Donnerstag und Freitag anbraten.,,,,,,
+meal_prep_step,1800_kcal_cut_plan_v1,3,Mittwoch,,,,,,,,,,,,,,,,,5,Lachs für Samstag/Sonntag frisch kaufen oder vorbereiten.,,,,,,
+meal_prep_step,1800_kcal_cut_plan_v1,3,Mittwoch,,,,,,,,,,,,,,,,,6,Gemüseboxen neu auffüllen.,,,,,,
+meal_prep_header,1800_kcal_cut_plan_v1,4,Sonntag,,,,,,,,,,,,,,,,,,,,,,,,Meal-Prep-Session
+meal_prep_step,1800_kcal_cut_plan_v1,4,Sonntag,,,,,,,,,,,,,,,,,1,Reis für Montag und Dienstag vorkochen.,,,,,,
+meal_prep_step,1800_kcal_cut_plan_v1,4,Sonntag,,,,,,,,,,,,,,,,,2,Kartoffeln für Dienstag und Mittwoch vorkochen.,,,,,,
+meal_prep_step,1800_kcal_cut_plan_v1,4,Sonntag,,,,,,,,,,,,,,,,,3,Hähnchen und Pute für 3 Tage braten oder backen.,,,,,,
+meal_prep_step,1800_kcal_cut_plan_v1,4,Sonntag,,,,,,,,,,,,,,,,,4,Hackfleisch für 2 Tage anbraten.,,,,,,
+meal_prep_step,1800_kcal_cut_plan_v1,4,Sonntag,,,,,,,,,,,,,,,,,5,"Brokkoli, Zucchini und Paprika waschen, schneiden und boxen.",,,,,,
+meal_prep_step,1800_kcal_cut_plan_v1,4,Sonntag,,,,,,,,,,,,,,,,,6,Skyr/Quark-Portionen abwiegen und Beeren bereitstellen.,,,,,,
+meal_prep_header,1800_kcal_cut_plan_v1,4,Mittwoch,,,,,,,,,,,,,,,,,,,,,,,,Meal-Prep-Session
+meal_prep_step,1800_kcal_cut_plan_v1,4,Mittwoch,,,,,,,,,,,,,,,,,1,Reis für Donnerstag bis Samstag vorkochen.,,,,,,
+meal_prep_step,1800_kcal_cut_plan_v1,4,Mittwoch,,,,,,,,,,,,,,,,,2,Kartoffeln für Freitag bis Sonntag vorkochen.,,,,,,
+meal_prep_step,1800_kcal_cut_plan_v1,4,Mittwoch,,,,,,,,,,,,,,,,,3,Neue Portion Hähnchen oder Pute vorbereiten.,,,,,,
+meal_prep_step,1800_kcal_cut_plan_v1,4,Mittwoch,,,,,,,,,,,,,,,,,4,Hackfleisch für Donnerstag und Freitag anbraten.,,,,,,
+meal_prep_step,1800_kcal_cut_plan_v1,4,Mittwoch,,,,,,,,,,,,,,,,,5,Lachs für Samstag/Sonntag frisch kaufen oder vorbereiten.,,,,,,
+meal_prep_step,1800_kcal_cut_plan_v1,4,Mittwoch,,,,,,,,,,,,,,,,,6,Gemüseboxen neu auffüllen.,,,,,,
+training_header,1800_kcal_cut_plan_v1,,,,,,,,,,,,,,,,,,,,,,,Glutes & Beine,,,
+training_exercise,1800_kcal_cut_plan_v1,,,,,,,,,,Hip Thrust,,,,,,,,,1,,,,Glutes & Beine,,,4x8-10
+training_exercise,1800_kcal_cut_plan_v1,,,,,,,,,,Bulgarian Split Squat,,,,,,,,,2,,,,Glutes & Beine,,,3x8-10 je Bein
+training_exercise,1800_kcal_cut_plan_v1,,,,,,,,,,Leg Press,,,,,,,,,3,,,,Glutes & Beine,,,3x10-12
+training_exercise,1800_kcal_cut_plan_v1,,,,,,,,,,Leg Curl,,,,,,,,,4,,,,Glutes & Beine,,,3x10-12
+training_exercise,1800_kcal_cut_plan_v1,,,,,,,,,,Wadenheben,,,,,,,,,5,,,,Glutes & Beine,,,3x12-15
+training_header,1800_kcal_cut_plan_v1,,,,,,,,,,,,,,,,,,,,,,,Oberkörper leicht,,,
+training_exercise,1800_kcal_cut_plan_v1,,,,,,,,,,Lat Pulldown,,,,,,,,,1,,,,Oberkörper leicht,,,3x8-12
+training_exercise,1800_kcal_cut_plan_v1,,,,,,,,,,Rudern sitzend,,,,,,,,,2,,,,Oberkörper leicht,,,3x8-12
+training_exercise,1800_kcal_cut_plan_v1,,,,,,,,,,Seitheben leicht,,,,,,,,,3,,,,Oberkörper leicht,,,3x12-15
+training_exercise,1800_kcal_cut_plan_v1,,,,,,,,,,Trizeps Kabel,,,,,,,,,4,,,,Oberkörper leicht,,,2x10-15
+training_exercise,1800_kcal_cut_plan_v1,,,,,,,,,,Face Pull,,,,,,,,,5,,,,Oberkörper leicht,,,2x12-15
+training_header,1800_kcal_cut_plan_v1,,,,,,,,,,,,,,,,,,,,,,,Core + lockeres Cardio,,,
+training_exercise,1800_kcal_cut_plan_v1,,,,,,,,,,Plank,,,,,,,,,1,,,,Core + lockeres Cardio,,,3 Sätze
+training_exercise,1800_kcal_cut_plan_v1,,,,,,,,,,Hanging Knee Raise oder Leg Raise,,,,,,,,,2,,,,Core + lockeres Cardio,,,3x10-15
+training_exercise,1800_kcal_cut_plan_v1,,,,,,,,,,Cable Crunch oder Crunch,,,,,,,,,3,,,,Core + lockeres Cardio,,,3x12-15
+training_exercise,1800_kcal_cut_plan_v1,,,,,,,,,,Cardio locker,,,,,,,,,4,,,,Core + lockeres Cardio,,,20-30 Minuten
+training_header,1800_kcal_cut_plan_v1,,,,,,,,,,,,,,,,,,,,,,,Schritte + Mobility,,,
+training_exercise,1800_kcal_cut_plan_v1,,,,,,,,,,Spaziergang,,,,,,,,,1,,,,Schritte + Mobility,,,10.000 Schritte
+training_exercise,1800_kcal_cut_plan_v1,,,,,,,,,,Mobility Hüfte/Beine,,,,,,,,,2,,,,Schritte + Mobility,,,10-15 Minuten
+training_header,1800_kcal_cut_plan_v1,,,,,,,,,,,,,,,,,,,,,,,Aktiv erholen oder optional Pump,,,
+training_exercise,1800_kcal_cut_plan_v1,,,,,,,,,,Spaziergang,,,,,,,,,1,,,,Aktiv erholen oder optional Pump,,,12.000 Schritte
+training_exercise,1800_kcal_cut_plan_v1,,,,,,,,,,Optional leichtes Po-/Glute-Pumptraining,,,,,,,,,2,,,,Aktiv erholen oder optional Pump,,,20-30 Minuten
+training_header,1800_kcal_cut_plan_v1,,,,,,,,,,,,,,,,,,,,,,,Meal Prep + Spaziergang,,,
+training_exercise,1800_kcal_cut_plan_v1,,,,,,,,,,Spaziergang,,,,,,,,,1,,,,Meal Prep + Spaziergang,,,10.000 Schritte
+training_exercise,1800_kcal_cut_plan_v1,,,,,,,,,,Meal Prep,,,,,,,,,2,,,,Meal Prep + Spaziergang,,,45-90 Minuten
